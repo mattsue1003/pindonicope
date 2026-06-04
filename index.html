@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>屏東縣 ICOPE 實務手冊 ｜ 評估 ‧ 介入 ‧ 轉介 ‧ 在地資源</title>
+    <meta name="description" content="屏東縣長者內在能力檢測（ICOPE）實務手冊。整合長期照護處、衛生所及特約醫事機構，提供完整評估、衛教、轉介、追蹤與 KPI 自評工具。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        *, :after, :before {
+            --tw-border-spacing-x: 0;
+            --tw-border-spacing-y: 0;
+            --tw-translate-x: 0;
+            --tw-translate-y: 0;
+            --tw-rotate: 0;
+            --tw-skew-x: 0;
+            --tw-skew-y: 0;
+            --tw-scale-x: 1;
+            --tw-scale-y: 1;
+            --tw-ring-offset-shadow: 0 0 #0000;
+            --tw-ring-shadow: 0 0 #0000;
+            --tw-shadow: 0 0 #0000;
+            box-sizing: border-box;
+            border: 0 solid #e5e7eb;
+        }
+        ::backdrop {
+            --tw-translate-x: 0;
+            --tw-translate-y: 0;
+        }
+        html {
+            line-height: 1.5;
+            -webkit-text-size-adjust: 100%;
+            tab-size: 4;
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        body {
+            margin: 0;
+            line-height: inherit;
+            background-color: #FAF6EE;
+            color: #1F1F1F;
+            -webkit-font-smoothing: antialiased;
+        }
+        body::before {
+            content: '';
+            position: fixed; inset: 0; pointer-events: none;
+            background-image:
+                radial-gradient(circle at 15% 30%, rgba(45, 95, 63, 0.03) 0%, transparent 55%),
+                radial-gradient(circle at 85% 75%, rgba(194, 65, 12, 0.03) 0%, transparent 55%);
+            z-index: 0;
+        }
+        h1, h2, h3, h4, .serif {
+            font-family: 'Noto Serif TC', serif;
+            font-feature-settings: "palt" 1;
+        }
+        .num-label { font-family: 'DM Mono', monospace; letter-spacing: 0.05em; }
+        
+        /* CSS Variables for theme */
+        :root {
+            --paper: #FAF6EE;
+            --paper-2: #F2EAE0;
+            --ink: #1F1F1F;
+            --ink-soft: #4A4A4A;
+            --ink-muted: #7E7E7E;
+            --line: #E6DBC8;
+            --line-strong: #C8B699;
+            --green: #1E4620;
+            --green-bg: #EAF2EB;
+            --green-soft: #437849;
+            --burgundy: #8B1E1E;
+            --burgundy-bg: #F9EBEB;
+            --burgundy-soft: #B84D4D;
+            --orange: #B23B00;
+            --orange-bg: #FAF0EB;
+            --orange-soft: #D35C22;
+            --purple: #4C1D95;
+            --purple-bg: #F5F0FA;
+            --purple-soft: #7C3AED;
+            --cream: #FFFDF9;
+            --gold: #A17B16;
+            --teal: #0F766E;
+            --teal-bg: #EFFBFA;
+        }
+
+        #progress-bar {
+            position: fixed; top: 0; left: 0; height: 3px;
+            background: linear-gradient(to right, var(--orange), var(--green));
+            z-index: 100; transition: width 0.1s ease; width: 0%;
+        }
+
+        .sidebar-link {
+            display: block; padding: 0.5rem 0.75rem; margin: 0.1rem 0;
+            border-radius: 6px; font-size: 0.875rem; color: var(--ink-soft);
+            border-left: 3px solid transparent; transition: all 0.15s ease; cursor: pointer;
+        }
+        .sidebar-link:hover { color: var(--ink); background: rgba(161, 123, 22, 0.06); }
+        .sidebar-link.active {
+            color: var(--orange); border-left-color: var(--orange);
+            background: var(--orange-bg); font-weight: 600;
+        }
+        .sidebar-link.sub { padding-left: 1.5rem; font-size: 0.8rem; }
+        .section-anchor { scroll-margin-top: 80px; }
+
+        .chapter-pill {
+            display: inline-flex; align-items: center; gap: 0.5rem;
+            padding: 0.35rem 0.85rem; border-radius: 999px;
+            font-family: 'DM Mono', monospace; font-size: 0.7rem;
+            letter-spacing: 0.1em; text-transform: uppercase;
+            border: 1px solid currentColor;
+        }
+
+        .drop-cap::first-letter {
+            font-family: 'Noto Serif TC', serif; font-size: 4rem; font-weight: 700;
+            float: left; line-height: 1; margin: 0.1rem 0.5rem 0 0; color: var(--green);
+        }
+
+        .callout {
+            border-left: 4px solid var(--line-strong); background: var(--paper-2);
+            padding: 1rem 1.25rem; border-radius: 0 8px 8px 0; margin: 1rem 0;
+        }
+        .callout-green { border-left-color: var(--green); background: var(--green-bg); }
+        .callout-purple { border-left-color: var(--purple); background: var(--purple-bg); }
+        .callout-burgundy { border-left-color: var(--burgundy); background: var(--burgundy-bg); }
+        .callout-orange { border-left-color: var(--orange); background: var(--orange-bg); }
+        .callout-cream { border-left-color: var(--gold); background: var(--cream); }
+        .callout-teal { border-left-color: var(--teal); background: var(--teal-bg); }
+        
+        .callout-title {
+            font-family: 'Noto Serif TC', serif; font-weight: 600;
+            margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;
+        }
+
+        .flow-stage { border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: white; }
+        .flow-stage-header { padding: 0.75rem 1rem; color: white; font-weight: 600; display: flex; align-items: center; gap: 0.75rem; }
+        .flow-stage-body { padding: 1rem; font-size: 0.9rem; line-height: 1.6; }
+        .flow-stage-footer { padding: 0.75rem 1rem; background: var(--paper-2); border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--ink-soft); }
+
+        table.data-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; margin: 1rem 0; }
+        table.data-table th { background: var(--paper-2); padding: 0.75rem; text-align: left; font-weight: 600; border-bottom: 2px solid var(--line-strong); font-family: 'Noto Serif TC', serif; }
+        table.data-table td { padding: 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+        table.data-table tr:hover { background: rgba(0,0,0,0.01); }
+
+        .domain-card { border: 1px solid var(--line); border-radius: 12px; background: white; padding: 1.5rem; transition: all 0.2s ease; height: 100%; }
+        .domain-card:hover { border-color: var(--green); transform: translateY(-2px); box-shadow: 0 8px 24px -8px rgba(30, 70, 32, 0.12); }
+
+        .qa-item { border-bottom: 1px solid var(--line); }
+        .qa-question { padding: 1rem 0; cursor: pointer; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; font-family: 'Noto Serif TC', serif; font-weight: 600; color: var(--ink); transition: color 0.15s; }
+        .qa-question:hover { color: var(--orange); }
+        .qa-question .icon { flex-shrink: 0; transition: transform 0.2s; color: var(--orange); font-size: 1.25rem; line-height: 1; }
+        .qa-item.open .qa-question .icon { transform: rotate(45deg); }
+        .qa-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; color: var(--ink-soft); font-size: 0.9rem; line-height: 1.7; }
+        .qa-item.open .qa-answer { max-height: 1200px; padding-bottom: 1rem; }
+
+        .search-input { width: 100%; padding: 0.65rem 0.85rem 0.65rem 2.25rem; border: 1px solid var(--line-strong); border-radius: 8px; background: white; font-family: inherit; font-size: 0.9rem; transition: border-color 0.15s; }
+        .search-input:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 2px rgba(178,59,0,0.1); }
+
+        .filter-chip { padding: 0.35rem 0.85rem; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 0.8rem; cursor: pointer; background: white; transition: all 0.15s; user-select: none; }
+        .filter-chip:hover { border-color: var(--orange); }
+        .filter-chip.active { background: var(--orange); color: white; border-color: var(--orange); }
+        .filter-chip.active-green { background: var(--green); color: white; border-color: var(--green); }
+        .filter-chip.active-purple { background: var(--purple); color: white; border-color: var(--purple); }
+
+        .unit-card, .referral-card, .hc-card { background: white; border: 1px solid var(--line); border-radius: 10px; padding: 1.1rem; transition: all 0.15s; }
+        .unit-card:hover { border-color: var(--green); box-shadow: 0 4px 12px -2px rgba(30,70,32,0.08); }
+        .referral-card:hover { border-color: var(--burgundy); box-shadow: 0 4px 12px -2px rgba(139,30,30,0.08); }
+        .hc-card:hover { border-color: var(--teal); box-shadow: 0 4px 12px -2px rgba(15,118,110,0.08); }
+
+        .map-btn { display: inline-flex; align-items: center; gap: 0.25rem; font-size: 0.725rem; padding: 0.35rem 0.75rem; border-radius: 6px; background: var(--paper-2); color: var(--ink-soft); border: 1px solid var(--line); text-decoration: none; transition: all 0.15s; font-weight: 500; }
+        .map-btn:hover { background: var(--orange-bg); color: var(--orange); border-color: var(--orange); }
+
+        .domain-pill { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.65rem; margin-right: 0.25rem; margin-top: 0.25rem; font-weight: 500; }
+        
+        .kpi-card { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 1.5rem; }
+        .kpi-input { width: 100%; padding: 0.5rem 0.75rem; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--paper); font-family: 'DM Mono', monospace; font-size: 0.95rem; text-align: right; }
+        .kpi-input:focus { outline: none; border-color: var(--orange); background: white; }
+        .kpi-result { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.25rem 0.6rem; border-radius: 4px; font-family: 'DM Mono', monospace; font-size: 0.85rem; font-weight: 600; }
+        .kpi-pass { background: var(--green-bg); color: var(--green); }
+        .kpi-warn { background: var(--orange-bg); color: var(--orange); }
+        .kpi-fail { background: var(--burgundy-bg); color: var(--burgundy); }
+
+        .chapter-divider { text-align: center; margin: 3rem 0; color: var(--line-strong); font-family: 'Noto Serif TC', serif; letter-spacing: 0.8em; font-size: 1.25rem; font-weight: 600; }
+        .ornament { text-align: center; color: var(--gold); font-size: 1.25rem; letter-spacing: 0.5em; margin: 2rem 0; }
+
+        #scroll-top {
+            position: fixed; bottom: 2rem; right: 2rem; width: 44px; height: 44px;
+            border-radius: 50%; background: var(--ink); color: white;
+            display: none; align-items: center; justify-content: center; cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15); z-index: 30; transition: background 0.15s;
+        }
+        #scroll-top:hover { background: var(--orange); }
+        #scroll-top.show { display: flex; }
+
+        /* Tailwind Utilities Emulation */
+        .fixed { position: fixed; }
+        .absolute { position: absolute; }
+        .relative { position: relative; }
+        .bottom-0 { bottom: 0; }
+        .left-0 { left: 0; }
+        .right-0 { right: 0; }
+        .top-0 { top: 0; }
+        .top-16 { top: 4rem; }
+        .z-10 { z-index: 10; }
+        .z-40 { z-index: 40; }
+        .mx-auto { margin-left: auto; margin-right: auto; }
+        .my-4 { margin-top: 1rem; margin-bottom: 1rem; }
+        .mb-2 { margin-bottom: 0.5rem; }
+        .mb-3 { margin-bottom: 0.75rem; }
+        .mb-4 { margin-bottom: 1rem; }
+        .mb-6 { margin-bottom: 1.5rem; }
+        .mb-8 { margin-bottom: 2rem; }
+        .mb-16 { margin-bottom: 4rem; }
+        .mb-20 { margin-bottom: 5rem; }
+        .mt-4 { margin-top: 1rem; }
+        .mt-6 { margin-top: 1.5rem; }
+        .mt-8 { margin-top: 2rem; }
+        .mt-10 { margin-top: 2.5rem; }
+        .mt-12 { margin-top: 3rem; }
+        .flex { display: flex; }
+        .grid { display: grid; }
+        .hidden { display: none; }
+        .h-1 { height: 0.25rem; }
+        .h-16 { height: 4rem; }
+        .w-16 { width: 4rem; }
+        .w-32 { width: 8rem; }
+        .w-72 { width: 18rem; }
+        .max-w-3xl { max-width: 48rem; }
+        .max-w-xl { max-width: 36rem; }
+        .shrink-0 { flex-shrink: 0; }
+        .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+        .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .flex-wrap { flex-wrap: wrap; }
+        .items-center { align-items: center; }
+        .items-start { align-items: flex-start; }
+        .items-baseline { align-items: baseline; }
+        .justify-between { justify-content: space-between; }
+        .gap-1 { gap: 0.25rem; }
+        .gap-2 { gap: 0.5rem; }
+        .gap-3 { gap: 0.75rem; }
+        .gap-4 { gap: 1rem; }
+        .overflow-x-auto { overflow-x: auto; }
+        .overflow-y-auto { overflow-y: auto; }
+        .rounded-md { border-radius: 0.375rem; }
+        .border-b { border-bottom-width: 1px; }
+        .border-t-2 { border-top-width: 2px; }
+        .bg-white { background-color: #fff; }
+        .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+        .px-4 { padding-left: 1rem; padding-right: 1rem; }
+        .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+        .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+        .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+        .py-12 { padding-top: 3rem; padding-bottom: 3rem; }
+        .text-center { text-align: center; }
+        .text-right { text-align: right; }
+        .text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+        .text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+        .text-2xl { font-size: 1.5rem; line-height: 2rem; }
+        .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+        .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+        .text-base { font-size: 1rem; line-height: 1.5rem; }
+        .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+        .text-xs { font-size: 0.75rem; line-height: 1rem; }
+        .font-bold { font-weight: 700; }
+        .font-semibold { font-weight: 600; }
+        .font-medium { font-weight: 500; }
+        .leading-loose { line-height: 2; }
+        .leading-relaxed { line-height: 1.625; }
+        .leading-snug { line-height: 1.375; }
+        .underline { text-decoration-line: underline; }
+        .space-y-1 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem; }
+        .space-y-2 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+        .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.75rem; }
+        .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+        .space-y-12 > :not([hidden]) ~ :not([hidden]) { margin-top: 3rem; }
+        .list-disc { list-style-type: disc; }
+        .list-decimal { list-style-type: decimal; }
+        .list-inside { list-style-position: inside; }
+
+        @media (min-width: 640px) {
+            .sm\:inline { display: inline; }
+            .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+        }
+        @media (min-width: 768px) {
+            .md\:col-span-2 { grid-column: span 2/span 2; }
+            .md\:flex { display: flex; }
+            .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        }
+        @media (min-width: 1024px) {
+            .lg\:ml-72 { margin-left: 18rem; }
+            .lg\:hidden { display: none; }
+            .lg\:px-12 { padding-left: 3rem; padding-right: 3rem; }
+            .lg\:py-16 { padding-top: 4rem; padding-bottom: 4rem; }
+            .lg\:py-20 { padding-top: 5rem; padding-bottom: 5rem; }
+            .lg\:text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+            .lg\:text-5xl { font-size: 3rem; line-height: 1; }
+            .lg\:text-6xl { font-size: 3.75rem; line-height: 1; }
+        }
+
+        @media print {
+            #header, #sidebar, #mobile-menu-btn, #scroll-top, #progress-bar { display: none !important; }
+            main { margin-left: 0 !important; max-width: 100% !important; }
+            .domain-card, .unit-card, .kpi-card, .referral-card { break-inside: avoid; }
+            .qa-item { break-inside: avoid; }
+            .qa-answer { max-height: none !important; padding-bottom: 1rem !important; }
+        }
+    </style>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<header id="header" class="fixed top-0 left-0 right-0 bg-[var(--paper)]/95 backdrop-blur z-40 border-b border-[var(--line)]">
+    <div class="flex items-center justify-between px-4 lg:px-6 h-16">
+        <div class="flex items-center gap-3">
+            <button id="mobile-menu-btn" class="lg:hidden p-2" aria-label="開啟目錄">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+            <div class="flex items-baseline gap-3">
+                <span class="serif text-xl font-bold" style="color: var(--green);">屏東縣 ICOPE</span>
+                <span class="text-xs text-[var(--ink-muted)] hidden sm:inline">實務手冊 ‧ 115 年版</span>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <button onclick="window.print()" class="hidden md:flex items-center gap-1 px-3 py-1 text-xs border border-[var(--line-strong)] rounded hover:bg-[var(--paper-2)] transition">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                列印 / 匯出 PDF
+            </button>
+        </div>
+    </div>
+</header>
+
+<div id="sidebar-overlay" style="position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 39; display: none;"></div>
+
+<nav id="sidebar" class="fixed top-16 left-0 bottom-0 w-72 bg-[var(--paper)] border-r border-[var(--line)] overflow-y-auto z-40 px-4 py-6">
+    <div class="text-xs num-label uppercase mb-3 text-[var(--ink-muted)]">目錄 ／ Contents</div>
+    <a href="#cover" class="sidebar-link">封面 ‧ 導覽</a>
+    <a href="#foreword" class="sidebar-link">手冊前言</a>
+    <a href="#how-to-use" class="sidebar-link"><span class="num-label text-[var(--green)] mr-2">壹</span>使用說明</a>
+    <a href="#background" class="sidebar-link"><span class="num-label text-[var(--green)] mr-2">貳</span>認識 ICOPE ‧ 屏東現況</a>
+    <a href="#six-domains" class="sidebar-link"><span class="num-label text-[var(--green)] mr-2">參</span>六大面向操作流程</a>
+    <a href="#cognition" class="sidebar-link sub">‧ 認知功能</a>
+    <a href="#mobility" class="sidebar-link sub">‧ 行動功能</a>
+    <a href="#nutrition" class="sidebar-link sub">‧ 營養功能</a>
+    <a href="#vision" class="sidebar-link sub">‧ 視力功能</a>
+    <a href="#hearing" class="sidebar-link sub">‧ 聽力功能</a>
+    <a href="#depression" class="sidebar-link sub">‧ 憂鬱情緒</a>
+    <a href="#techniques" class="sidebar-link"><span class="num-label text-[var(--green)] mr-2">肆</span>提升評估技術</a>
+    <a href="#health-ed" class="sidebar-link"><span class="num-label text-[var(--green)] mr-2">伍</span>提升衛教效能</a>
+    <a href="#referral" class="sidebar-link"><span class="num-label text-[var(--green)] mr-2">陸</span>促進轉介機制</a>
+    <a href="#tracking" class="sidebar-link"><span class="num-label text-[var(--green)] mr-2">柒</span>追蹤後測管理</a>
+    <a href="#kpi-tool" class="sidebar-link sub">‧ KPI 自評工具</a>
+    <div class="text-xs num-label uppercase mt-6 mb-3 text-[var(--ink-muted)]">附錄 ／ Appendix</div>
+    <a href="#referrals" class="sidebar-link" style="background: var(--burgundy-bg); color: var(--burgundy); font-weight:600;">★ 轉介單位查詢</a>
+    <a href="#units" class="sidebar-link" style="background: var(--green-bg); color: var(--green); font-weight:600;">評估特約機構</a>
+    <a href="#health-centers" class="sidebar-link">33 區衛生所駐點</a>
+    <a href="#integrated" class="sidebar-link">跨領域整合資源</a>
+    <a href="#forms" class="sidebar-link">實務工作表單</a>
+    <a href="#qa" class="sidebar-link">常見問題 Q&amp;A</a>
+    
+    <div class="mt-8 pt-4 border-t border-[var(--line)]">
+        <div class="text-xs text-[var(--ink-muted)] leading-relaxed">
+            <div class="serif font-semibold mb-1 text-[var(--ink-soft)]">屏東緊急諮詢資源</div>
+            <div>長期照護專線：1966</div>
+            <div>安心專線：1925</div>
+            <div>生命線：1995</div>
+            <div>縣民當家熱線：1999</div>
+        </div>
+    </div>
+</nav>
+
+<main class="lg:ml-72 pt-16">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-12 py-8 lg:py-16 relative z-10">
+        
+        <!-- 封面 -->
+        <section id="cover" class="section-anchor mb-20">
+            <div class="text-center py-12 lg:py-20">
+                <div class="num-label text-xs tracking-[0.3em] text-[var(--gold)] mb-6">PINGTUNG ‧ ICOPE ‧ HANDBOOK</div>
+                <h1 class="serif text-4xl lg:text-6xl font-bold mb-3" style="color: var(--green);">屏東縣</h1>
+                <h1 class="serif text-3xl lg:text-5xl font-bold mb-4" style="color: var(--green);">長者內在能力檢測 ICOPE</h1>
+                <h2 class="serif text-2xl lg:text-3xl font-medium mb-8" style="color: var(--orange);">實務手冊 ‧ 評估 ‧ 介入 ‧ 轉介</h2>
+                <div class="ornament">❦ ❦ ❦</div>
+                <p class="text-base lg:text-lg leading-loose text-[var(--ink-soft)] max-w-xl mx-auto">
+                    協助 評估同仁 掌握標準化技術與追蹤<br>
+                    協助 社區據點 快速媒合轉介在地資源<br>
+                    協助 民眾家屬 認識 ICOPE 與預防功能衰退
+                </p>
+                <div class="num-label text-xs tracking-widest text-[var(--ink-muted)] mt-12">中華民國 115 年修訂版 ‧ 屏東縣專用</div>
+            </div>
+
+            <h3 class="serif text-xl font-bold mt-8 mb-4 text-center">三大讀者導覽路徑</h3>
+            <div class="grid md:grid-cols-3 gap-4 mt-4">
+                <div class="callout callout-green" style="margin:0;">
+                    <div class="callout-title"><span style="color: var(--green);">▍</span>評估同仁</div>
+                    <p class="text-xs leading-relaxed mb-3">適用對象：基層衛生所醫事人員、特約醫院、診所、物理治療所及長照個管同仁。</p>
+                    <div class="text-xs leading-loose">
+                        <div class="font-semibold mb-1" style="color: var(--green);">精選推薦章節：</div>
+                        <div>→ <a href="#six-domains" class="underline">參、六大面向操作流程</a></div>
+                        <div>→ <a href="#techniques" class="underline">肆、提升施測技術</a></div>
+                        <div>→ <a href="#tracking" class="underline">柒、追蹤管理與自評</a></div>
+                    </div>
+                </div>
+                <div class="callout callout-orange" style="margin:0;">
+                    <div class="callout-title"><span style="color: var(--orange);">▍</span>社區夥伴</div>
+                    <p class="text-xs leading-relaxed mb-3">適用對象：文化健康站、關懷據點、綠色照顧站、樂齡中心、鄉鎮公所及社區志工夥伴。</p>
+                    <div class="text-xs leading-loose">
+                        <div class="font-semibold mb-1" style="color: var(--orange);">精選推薦章節：</div>
+                        <div>→ <a href="#units" class="underline">附錄二、特約評估機構</a></div>
+                        <div>→ <a href="#referrals" class="underline">附錄一、轉介單位檢索</a></div>
+                        <div>→ <a href="#qa" class="underline">附錄六、常見問題 Q&amp;A</a></div>
+                    </div>
+                </div>
+                <div class="callout callout-burgundy" style="margin:0;">
+                    <div class="callout-title"><span style="color: var(--burgundy);">▍</span>民眾 / 照顧者</div>
+                    <p class="text-xs leading-relaxed mb-3">適用對象：65 歲以上銀髮市民、原民部落長輩（55歲以上）及辛勞的家庭照顧者。</p>
+                    <div class="text-xs leading-loose">
+                        <div class="font-semibold mb-1" style="color: var(--burgundy);">精選推薦章節：</div>
+                        <div>→ <a href="#background" class="underline">貳、認識 ICOPE 服務</a></div>
+                        <div>→ <a href="#health-ed" class="underline">伍、提升自我衛教效能</a></div>
+                        <div>→ LINE 官方帳號 <span class="num-label">@hpaicope</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="callout callout-cream mt-6">
+                <div class="callout-title" style="color: var(--gold);">▍ 編製基礎與在地整合</div>
+                <p class="text-xs leading-relaxed">
+                    本實務手冊係依據衛生福利部國民健康署《整合性長者功能評估服務工作手冊》與 WHO ICOPE 最新指引，並結合 **屏東縣政府長期照護處** 與 **屏東縣政府衛生局** 之在地化實務運作流程編製。本縣目前設有涵蓋 33 鄉鎮市之特約評估單位及完整之社會資源銜接地圖。
+                </p>
+            </div>
+        </section>
+
+        <!-- 前言 -->
+        <section id="foreword" class="section-anchor mb-16">
+            <div class="chapter-divider">手冊前言</div>
+            <div class="space-y-5 text-[15px] leading-loose">
+                <p class="drop-cap">
+                    屏東縣幅員遼闊，狹長的地形橫跨平原、偏鄉、原民部落與離島小琉球。隨著高齡化與少子化趨勢，屏東縣高齡人口比率已邁入超高齡社會。為了守護在地長輩的健康主體性，世界衛生組織（WHO）極力推崇的「整合性長者照護（ICOPE）」框架，正是我們在社區、部落、醫療前端預防失能的最強利器。
+                </p>
+                <p>
+                    本手冊旨在打通「篩檢、評估、介入、轉介、追蹤」的綠色通道。屏東縣創全國之先，成立一級機關**「長期照護處」**，整合全縣失智共照、社區心理衛生、輔具、運動與營養網絡，提供極具屏東特色的跨領域照護。
+                </p>
+                <p>
+                    我們深知，偏鄉長輩就醫往返不易。因此，本手冊特別收錄了**全縣 33 鄉鎮市衛生所的服務時間**，以及**在地轉介檢索名冊**，並提供一鍵開啟 Google 地圖導航功能，讓評估人員與家屬能以最快、最直覺的方式找到最近的資源，實現在地老化、健康安老。
+                </p>
+                <p class="text-right text-sm text-[var(--ink-muted)] mt-8">屏東縣政府長期照護處 ‧ 衛生局 關心您</p>
+            </div>
+        </section>
+
+        <!-- 壹、使用說明 -->
+        <section id="how-to-use" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--green);"><span>CHAPTER 01</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">壹、使用說明</h2>
+                <div class="h-1 w-16" style="background: var(--green);"></div>
+            </div>
+            
+            <h3 class="serif text-xl font-bold mt-8 mb-4">章節與讀者導覽對應表</h3>
+            <div class="overflow-x-auto">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th class="w-16">章節</th>
+                            <th class="w-32">主要受眾</th>
+                            <th>實務功能與閱讀重點</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="num-label font-bold">貳</span></td>
+                            <td>所有讀者</td>
+                            <td>屏東推動現況、雙軌評估管道與鼓勵政策說明</td>
+                        </tr>
+                        <tr>
+                            <td><span class="num-label font-bold">參</span></td>
+                            <td><span style="color: var(--green); font-weight:600;">評估同仁</span></td>
+                            <td>六大面向「初評、複評、計畫、追蹤」標準作業程序</td>
+                        </tr>
+                        <tr>
+                            <td><span class="num-label font-bold">肆</span></td>
+                            <td><span style="color: var(--green); font-weight:600;">評估同仁</span></td>
+                            <td>精進量表操作技巧與施測常見十大誤區排除</td>
+                        </tr>
+                        <tr>
+                            <td><span class="num-label font-bold">伍</span></td>
+                            <td>所有讀者</td>
+                            <td>六大面向自我保健衛教（提供部落與社區在地素材）</td>
+                        </tr>
+                        <tr>
+                            <td><span class="num-label font-bold">陸</span></td>
+                            <td>評估 / 社區據點</td>
+                            <td>屏東在地跨網絡轉介通道與危機處理機制</td>
+                        </tr>
+                        <tr>
+                            <td><span class="num-label font-bold">柒</span></td>
+                            <td>評估同仁</td>
+                            <td>建置追蹤管理流程與**互動式 KPI 自評工具**</td>
+                        </tr>
+                        <tr style="background: var(--paper-2);"><td colspan="3" class="font-semibold text-center">附錄快捷檢索系統</td></tr>
+                        <tr>
+                            <td>附錄一</td>
+                            <td>所有讀者</td>
+                            <td>★ **屏東在地轉介單位篩選檢索**（整合一鍵導航地圖）</td>
+                        </tr>
+                        <tr>
+                            <td>附錄二</td>
+                            <td>所有讀者</td>
+                            <td>★ **全縣特約醫事評估機構**（分四大行政分區快捷查詢）</td>
+                        </tr>
+                        <tr>
+                            <td>附錄三</td>
+                            <td>所有讀者</td>
+                            <td>**33 鄉鎮市衛生所** ICOPE 駐點與聯絡資訊</td>
+                        </tr>
+                        <tr>
+                            <td>附錄四</td>
+                            <td>評估 / 社區據點</td>
+                            <td>屏東縣長期照護處、社福、輔具與危機整合窗口</td>
+                        </tr>
+                        <tr>
+                            <td>附錄五</td>
+                            <td>評估同仁</td>
+                            <td>實務工作表單範本（初評、轉介單、電訪表）</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="serif text-xl font-bold mt-10 mb-4">手冊核心色彩編碼</h3>
+            <p class="text-sm leading-relaxed mb-4 text-[var(--ink-soft)]">
+                本手冊各章節穿插視覺化區塊，您可以透過顏色快速辨識當前內容性質：
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                <div class="callout callout-green" style="margin:0;"><div class="callout-title text-sm" style="color: var(--green);">森林綠</div><div class="text-xs">標準流程 ‧ 施測評估</div></div>
+                <div class="callout callout-purple" style="margin:0;"><div class="callout-title text-sm" style="color: var(--purple);">優雅紫</div><div class="text-xs">複評說明 ‧ 核心衛教</div></div>
+                <div class="callout callout-burgundy" style="margin:0;"><div class="callout-title text-sm" style="color: var(--burgundy);">楓葉紅</div><div class="text-xs">醫療轉介 ‧ 危機處置</div></div>
+                <div class="callout callout-orange" style="margin:0;"><div class="callout-title text-sm" style="color: var(--orange);">太陽橘</div><div class="text-xs">追蹤後測 ‧ 數據管理</div></div>
+            </div>
+        </section>
+
+        <!-- 貳、認識 ICOPE 與屏東現況 -->
+        <section id="background" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--green);"><span>CHAPTER 02</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">貳、認識 ICOPE ‧ 屏東推動現況</h2>
+                <div class="h-1 w-16" style="background: var(--green);"></div>
+            </div>
+
+            <h3 class="serif text-xl font-bold mt-6 mb-4">全縣四大區域特約布局</h3>
+            <p class="text-sm leading-loose mb-4 text-[var(--ink-soft)]">
+                為落實就近評估，本手冊將屏東縣 33 鄉鎮市規劃為**「屏北區、屏中區、屏南區、恆春半島區」**四大照護生活圈，共佈設 33 家衛生所及多家特約醫院、診所、藥局：
+            </p>
+            <div id="district-stats" class="grid grid-cols-2 md:grid-cols-4 gap-2 my-6"></div>
+
+            <h3 class="serif text-xl font-bold mt-10 mb-4">屏東縣長者量六力 ‧ 鼓勵與衛教宣導措施</h3>
+            <div class="callout callout-cream">
+                <p class="text-sm leading-relaxed">
+                    為了提高長輩篩檢意願，本縣不定期舉辦**「長者量六力，健康好禮送」**活動。凡至各鄉鎮市衛生所或特約機構完成 ICOPE 評估之長者，即可獲得限量精美健康宣導品（如實用計步器、環保餐具或健康提袋，詳情以本縣長期照護處最新公告為準）。
+                </p>
+            </div>
+
+            <h3 class="serif text-xl font-bold mt-10 mb-4">「數位自評」與「實體機構」雙軌模式</h3>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="callout callout-green" style="margin:0;">
+                    <div class="callout-title text-sm" style="color: var(--green);">📱 管道一：LINE 線上自評</div>
+                    <ul class="text-xs leading-relaxed space-y-1 list-disc list-inside">
+                        <li>加入國健署官方 LINE 帳號 <span class="num-label font-bold">@hpaicope</span></li>
+                        <li>適合家屬在家協助長輩，或據點志工集體自評</li>
+                        <li>若自評出現異常，可導航至屏東特約機構進行精確複評</li>
+                    </ul>
+                </div>
+                <div class="callout callout-purple" style="margin:0;">
+                    <div class="callout-title text-sm" style="color: var(--purple);">🏥 管道二：實體特約機構</div>
+                    <ul class="text-xs leading-relaxed space-y-1 list-disc list-inside">
+                        <li>由專業醫事人員、衛生所公衛護理師進行面對面施測</li>
+                        <li>提供初評、精密量表複評、開立轉介與專業衛教服務</li>
+                        <li>可結合社區外展筛檢或部落文化健康站巡迴服務</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="serif text-xl font-bold mt-10 mb-4">ICOPE 服務四大階段</h3>
+            <div class="space-y-3 mt-4">
+                <div class="flow-stage">
+                    <div class="flow-stage-header" style="background: var(--green);"><span class="num-label text-xs opacity-80">ST-01</span><span>步驟一：初評篩檢 (Screening)</span><span class="ml-auto text-xs opacity-80">5-10 分鐘</span></div>
+                    <div class="flow-stage-body">快速篩檢六大面向基本指標（如重複3項物品、椅子起身5次），抓出潛在衰退項目。</div>
+                </div>
+                <div class="flow-stage">
+                    <div class="flow-stage-header" style="background: var(--purple);"><span class="num-label text-xs opacity-80">ST-02</span><span>步驟二：複評量化 (Assessment)</span><span class="ml-auto text-xs opacity-80">15-20 分鐘</span></div>
+                    <div class="flow-stage-body">針對初評異常項目，深入施測標準量表（BHT/AD8、SPPB、MNA-SF、GDS-15）以判定嚴重度。</div>
+                </div>
+                <div class="flow-stage">
+                    <div class="flow-stage-header" style="background: var(--burgundy);"><span class="num-label text-xs opacity-80">ST-03</span><span>步驟三：介入與轉介 (Intervention)</span><span class="ml-auto text-xs opacity-80">當日完成</span></div>
+                    <div class="flow-stage-body">提供精準個人化衛教、開立轉介單、對接本縣長期照護處或醫療機構。</div>
+                </div>
+                <div class="flow-stage">
+                    <div class="flow-stage-header" style="background: var(--orange);"><span class="num-label text-xs opacity-80">ST-04</span><span>步驟四：追蹤與後測 (Follow-up)</span><span class="ml-auto text-xs opacity-80">30-60 天 / 3-6 個月</span></div>
+                    <div class="flow-stage-body">進行電話關懷或據點複測，確認介入成效，確保長輩內在能力獲得改善。</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 參、六大面向操作流程 -->
+        <section id="six-domains" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--green);"><span>CHAPTER 03</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">參、六大面向操作流程</h2>
+                <div class="h-1 w-16" style="background: var(--green);"></div>
+            </div>
+            <p class="text-sm leading-loose mb-8 text-[var(--ink-soft)]">
+                本章將認知、行動、營養、視力、聽力、憂鬱情緒等六大內在能力，依據標準評估與處置流程進行細緻拆解：
+            </p>
+            <div id="domains-content" class="space-y-12"></div>
+        </section>
+
+        <!-- 肆、提升施測技術 -->
+        <section id="techniques" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--green);"><span>CHAPTER 04</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">肆、提升評估施測技術</h2>
+                <div class="h-1 w-16" style="background: var(--green);"></div>
+            </div>
+
+            <h3 class="serif text-xl font-bold mb-4">高標評估前中後三大原則</h3>
+            <div class="grid md:grid-cols-3 gap-3">
+                <div class="domain-card" style="padding:1rem;">
+                    <div class="text-xs num-label uppercase mb-2" style="color: var(--green);">Phase 1. Pre</div>
+                    <div class="serif font-semibold mb-2">環境與器具整備</div>
+                    <ul class="text-xs leading-relaxed space-y-1 text-[var(--ink-soft)]">
+                        <li>‧ 提供充足光線、無干擾的獨立空間</li>
+                        <li>‧ 準備穩固、高度約45公分無扶手靠牆椅</li>
+                        <li>‧ 確保長輩配戴合適眼鏡與運作正常的助聽器</li>
+                    </ul>
+                </div>
+                <div class="domain-card" style="padding:1rem;">
+                    <div class="text-xs num-label uppercase mb-2" style="color: var(--green);">Phase 2. Doing</div>
+                    <div class="serif font-semibold mb-2">溝通與引導藝術</div>
+                    <ul class="text-xs leading-relaxed space-y-1 text-[var(--ink-soft)]">
+                        <li>‧ 語速放慢（一字一頓），必要時使用簡單台語或客語說明</li>
+                        <li>‧ 保持耐心、切忌露出不耐煩或代答暗示</li>
+                        <li>‧ 婉拒家屬在旁搶答、代勞操作</li>
+                    </ul>
+                </div>
+                <div class="domain-card" style="padding:1rem;">
+                    <div class="text-xs num-label uppercase mb-2" style="color: var(--green);">Phase 3. Post</div>
+                    <div class="serif font-semibold mb-2">嚴謹紀錄與交接</div>
+                    <ul class="text-xs leading-relaxed space-y-1 text-[var(--ink-soft)]">
+                        <li>‧ 結束時當場確實記錄填寫表單</li>
+                        <li>‧ 發現異常項目，隨即進行衛教說明</li>
+                        <li>‧ 告知下次電話關懷或後測的約定時程</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="serif text-xl font-bold mt-12 mb-4">特約量表核心精要</h3>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="callout callout-purple" style="margin:0;">
+                    <div class="callout-title text-sm" style="color: var(--purple);">BHT（腦適能）與 AD8（極早期失智量表）</div>
+                    <p class="text-xs leading-relaxed">
+                        認知面向複評使用。BHT 需由長輩本人作答，計分小於等於 9 分為異常；AD8 可由熟稔其日常生活的家屬或照服員填寫，計分大於等於 2 分為異常。
+                    </p>
+                </div>
+                <div class="callout callout-purple" style="margin:0;">
+                    <div class="callout-title text-sm" style="color: var(--purple);">SPPB（簡易身體表現功能量表）</div>
+                    <p class="text-xs leading-relaxed">
+                        行動複評之黃金標準，包含平衡（並足、半串聯、全串聯各10秒）、步行速度（4公尺測時）、椅起5次測時。總分小於等於 9 分表示具有跌倒與衰弱風險。
+                    </p>
+                </div>
+            </div>
+
+            <h3 class="serif text-xl font-bold mt-12 mb-4">施測十大常見誤區與正確防守</h3>
+            <div class="overflow-x-auto">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th class="w-32">常見施測錯誤</th>
+                            <th>潛在危害與誤差</th>
+                            <th>標準正確作法</th>
+                        </tr>
+                    </thead>
+                    <tbody id="errors-table"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 伍、提升衛教效能 -->
+        <section id="health-ed" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--purple);"><span>CHAPTER 05</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">伍、提升衛教效能</h2>
+                <div class="h-1 w-16" style="background: var(--purple);"></div>
+            </div>
+
+            <div class="callout callout-purple">
+                <div class="callout-title" style="color: var(--purple);">▍ 社區與部落衛教四大心法</div>
+                <ol class="text-sm leading-relaxed space-y-1 list-decimal list-inside">
+                    <li>配合在地語系（原住民部落可加入族語、偏鄉多採閩南語或客語溝通）。</li>
+                    <li>提供圖文並茂的大字級衛教單張。</li>
+                    <li>每次衛教以一個觀念為核心（例如：天天吃足量豆魚蛋肉，保持好肌力）。</li>
+                    <li>採用「回授法（Teach-Back）」，請長輩複述或示範動作，確認充分理解。</li>
+                </ol>
+            </div>
+
+            <p class="text-sm leading-loose mt-6 mb-4 text-[var(--ink-soft)]">
+                以下整理六大面向的日常保養與異常介入衛教指南（點選加號展開）：
+            </p>
+            <div id="health-ed-content" class="space-y-3"></div>
+        </section>
+
+        <!-- 陸、促進轉介機制 -->
+        <section id="referral" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--burgundy);"><span>CHAPTER 06</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">陸、促進轉介機制</h2>
+                <div class="h-1 w-16" style="background: var(--burgundy);"></div>
+            </div>
+
+            <div class="callout callout-burgundy">
+                <div class="callout-title" style="color: var(--burgundy);">▍ 屏東縣 ICOPE 轉介核心 SOP</div>
+                <ol class="text-sm leading-relaxed space-y-2 list-decimal list-inside">
+                    <li><strong>初複評異常確認</strong>：判定需就醫或社區資源介入。</li>
+                    <li><strong>開立正式轉介單</strong>：詳列評估分數與異常主訴。</li>
+                    <li><strong>主動對接窗口</strong>：致電轉介之醫療院所、失智共照或輔具中心確認量能。</li>
+                    <li><strong>登錄與追蹤</strong>：記錄轉介日期，並於 7 日內電訪確認長輩是否成功媒合。</li>
+                    <li><strong>啟動長照處整合</strong>：若個案多重衰弱、生活無法自理，立即協助撥打 <span class="num-label font-bold text-[var(--burgundy)]">1966</span> 由本縣長期照護處照管專員介入。</li>
+                </ol>
+            </div>
+
+            <h3 class="serif text-xl font-bold mt-10 mb-4">六大面向專業轉介地圖</h3>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="domain-card" style="padding:1rem;">
+                    <div class="text-xs num-label uppercase mb-1" style="color: var(--burgundy);">認知退化</div>
+                    <ul class="text-xs leading-relaxed text-[var(--ink-soft)] space-y-1 list-disc list-inside">
+                        <li><strong>醫療：</strong>部立屏東醫院、屏東榮總、屏東秀傳、屏基、東港安泰等神經內科或身心科。</li>
+                        <li><strong>社區：</strong>屏東縣各失智共同照護中心、失智社區服務據點（瑞智學堂）。</li>
+                    </ul>
+                </div>
+                <div class="domain-card" style="padding:1rem;">
+                    <div class="text-xs num-label uppercase mb-1" style="color: var(--burgundy);">行動衰退</div>
+                    <ul class="text-xs leading-relaxed text-[var(--ink-soft)] space-y-1 list-disc list-inside">
+                        <li><strong>醫療：</strong>各大醫院復健科、骨科及特約物理治療所。</li>
+                        <li><strong>社區：</strong>各鄉鎮國民運動中心、社區關懷據點健康促進課程、銀髮健身俱樂部。</li>
+                    </ul>
+                </div>
+                <div class="domain-card" style="padding:1rem;">
+                    <div class="text-xs num-label uppercase mb-1" style="color: var(--burgundy);">營養不良</div>
+                    <ul class="text-xs leading-relaxed text-[var(--ink-soft)] space-y-1 list-disc list-inside">
+                        <li><strong>臨床：</strong>各大醫院營養師門診諮詢。</li>
+                        <li><strong>社區：</strong>屏東縣社區營養推廣中心（提供免費專業營養諮詢與部落推廣）。</li>
+                    </ul>
+                </div>
+                <div class="domain-card" style="padding:1rem;">
+                    <div class="text-xs num-label uppercase mb-1" style="color: var(--burgundy);">憂鬱情緒</div>
+                    <ul class="text-xs leading-relaxed text-[var(--ink-soft)] space-y-1 list-disc list-inside">
+                        <li><strong>專業：</strong>屏東縣各分區「社區心理衛生中心」心理師諮商、身心科診所。</li>
+                        <li><strong>緊急：</strong>24小時免付費安心專線 1925、生命線 1995。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 柒、追蹤管理與 KPI 系統 -->
+        <section id="tracking" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--orange);"><span>CHAPTER 07</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">柒、追蹤管理與後測落實</h2>
+                <div class="h-1 w-16" style="background: var(--orange);"></div>
+            </div>
+
+            <p class="drop-cap text-sm leading-loose">
+                完成篩檢只是起點，後續追蹤與再次評估（後測）才是維持長輩身體內在能力的關鍵指標。本章提供系統化、具可操作性的追蹤排程與提升成效實務。
+            </p>
+
+            <h3 class="serif text-xl font-bold mt-8 mb-4">黃金雙時序追蹤架構</h3>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="flow-stage">
+                    <div class="flow-stage-header" style="background: var(--orange);"><span>階段一：30-60 天 ‧ 關懷與追蹤</span></div>
+                    <div class="flow-stage-body">
+                        <strong>核心工作：</strong><br>
+                        電訪或實地家訪，確認介入與轉介執行現況：
+                        <ul class="text-xs leading-relaxed space-y-1 list-disc list-inside mt-2 text-[var(--ink-soft)]">
+                            <li>是否前往轉介單位就醫或尋求輔具？</li>
+                            <li>日常生活中，衛教執行上有無窒礙難行處？</li>
+                            <li>有無需要長期照護處協助的其他資源？</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flow-stage">
+                    <div class="flow-stage-header" style="background: var(--green);"><span>階段二：3-6 個月 ‧ 再次檢測（後測）</span></div>
+                    <div class="flow-stage-body">
+                        <strong>核心工作：</strong><br>
+                        邀約長輩回院所，針對當初初評/複評**異常面向**重測：
+                        <ul class="text-xs leading-relaxed space-y-1 list-disc list-inside mt-2 text-[var(--ink-soft)]">
+                            <li>重新施測椅子起身（行動）或 BHT/AD8（認知）</li>
+                            <li>評估各項能力是維持、進步或持續惡化</li>
+                            <li>後測改善者，予以結案並回歸年度定期篩檢</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="kpi-tool" class="section-anchor mt-12 pt-8 border-t border-[var(--line)]">
+                <h3 class="serif text-2xl font-bold mb-3" style="color: var(--orange);">屏東縣 ICOPE 實務 KPI 績效自評工具</h3>
+                <p class="text-sm leading-relaxed mb-4 text-[var(--ink-soft)]">
+                    請輸入機構內部的當月實務數據，系統將自動計算各項率值，並比對品管目標（本工具僅在瀏覽器本機端運行）：
+                </p>
+                <div class="kpi-card">
+                    <div id="kpi-rows" class="space-y-4"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 附錄一、轉介單位檢索 -->
+        <section id="referrals" class="section-anchor mb-20 pt-8 border-t-2 border-[var(--line-strong)]">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--burgundy);"><span>APPENDIX 01</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">附錄一、轉介資源快捷查詢系統</h2>
+                <div class="h-1 w-16" style="background: var(--burgundy);"></div>
+            </div>
+
+            <div class="callout callout-teal mb-6">
+                <p class="text-xs leading-relaxed">
+                    整合屏東縣政府長期照護處之精選名冊。支援「生活行政分區」、「機構類別」、「異常面向」三重交叉篩選與關鍵字全文搜尋，每筆資料點選可一鍵啟動 Google 地圖導航。
+                </p>
+            </div>
+
+            <div class="relative mb-4">
+                <input id="ref-search" class="search-input" type="text" placeholder="輸入機構名稱、特色、地址關鍵字搜尋...">
+            </div>
+
+            <div class="space-y-3">
+                <div>
+                    <div class="text-xs num-label uppercase mb-2 text-[var(--ink-muted)]">屏東行政生活圈</div>
+                    <div id="ref-district-filters" class="flex flex-wrap gap-2"></div>
+                </div>
+                <div>
+                    <div class="text-xs num-label uppercase mb-2 text-[var(--ink-muted)]">機構服務類別</div>
+                    <div id="ref-cat-filters" class="flex flex-wrap gap-2"></div>
+                </div>
+                <div>
+                    <div class="text-xs num-label uppercase mb-2 text-[var(--ink-muted)]">ICOPE 對應面向</div>
+                    <div id="ref-domain-filters" class="flex flex-wrap gap-2"></div>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-between mt-6 mb-4">
+                <div id="ref-count" class="text-sm text-[var(--ink-soft)]"></div>
+                <button id="ref-reset" class="text-xs px-3 py-1 border border-[var(--line-strong)] rounded hover:bg-[var(--paper-2)] transition">重設所有條件</button>
+            </div>
+
+            <div id="ref-results" class="space-y-4"></div>
+        </section>
+
+        <!-- 附錄二、評估特約機構 -->
+        <section id="units" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--green);"><span>APPENDIX 02</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">附錄二、特約醫事評估機構名冊</h2>
+                <div class="h-1 w-16" style="background: var(--green);"></div>
+            </div>
+
+            <div class="callout callout-green mb-6">
+                <p class="text-xs leading-relaxed">
+                    本縣 ICOPE 評估單位由衛生所領軍，結合區域各大醫院、特約優質醫療診所。提供鄉親在地的內在能力初篩與詳盡量表複評。
+                </p>
+            </div>
+
+            <div class="relative mb-4">
+                <input id="unit-search" class="search-input" type="text" placeholder="搜尋特約單位名稱、層級或聯絡資訊...">
+            </div>
+
+            <div class="space-y-3">
+                <div>
+                    <div class="text-xs num-label uppercase mb-2 text-[var(--ink-muted)]">屏東分區</div>
+                    <div id="district-filters" class="flex flex-wrap gap-2"></div>
+                </div>
+                <div>
+                    <div class="text-xs num-label uppercase mb-2 text-[var(--ink-muted)]">醫事機構層級</div>
+                    <div id="level-filters" class="flex flex-wrap gap-2"></div>
+                </div>
+            </div>
+
+            <div id="unit-count" class="text-sm text-[var(--ink-soft)] mt-4 mb-3"></div>
+            <div id="units-results" class="space-y-4"></div>
+        </section>
+
+        <!-- 附錄三、33 區衛生所駐點 -->
+        <section id="health-centers" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--teal);"><span>APPENDIX 03</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">附錄三、33 鄉鎮市衛生所服務窗口</h2>
+                <div class="h-1 w-16" style="background: var(--teal);"></div>
+            </div>
+            <p class="text-sm leading-loose mb-6 text-[var(--ink-soft)]">
+                本縣 33 鄉鎮市衛生所皆設有 ICOPE 篩檢與專業諮詢專口。長輩可攜帶健保卡，於公衛門診或定期篩檢時段免費受檢（點選地圖可一鍵開啟導航）：
+            </p>
+            <div id="health-centers-list" class="space-y-3"></div>
+        </section>
+
+        <!-- 附錄四、跨領域整合資源 -->
+        <section id="integrated" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--gold);"><span>APPENDIX 04</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">附錄四、跨領域整合諮詢窗口</h2>
+                <div class="h-1 w-16" style="background: var(--gold);"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="callout callout-green" style="margin:0;">
+                    <div class="callout-title text-sm" style="color: var(--green);">▍ 屏東縣政府長期照護處</div>
+                    <p class="text-xs leading-relaxed">
+                        <strong>業務內容：</strong>長照 2.0 照管中心、到府評估、原鄉照護科、機構管理與喘息服務。<br>
+                        <strong>地址：</strong>屏東市自由路 272 號<br>
+                        <strong>諮詢專線：</strong>直撥 <span class="num-label font-bold">1966</span> (免付費)
+                    </p>
+                </div>
+                <div class="callout callout-purple" style="margin:0;">
+                    <div class="callout-title text-sm" style="color: var(--purple);">▍ 失智症共同照護中心</div>
+                    <p class="text-xs leading-relaxed">
+                        提供失智疑似個案就醫確診、照護個案管理及家屬支持方案：
+                        <br>‧ 屏基共照中心：08-7368686
+                        <br>‧ 部立屏東醫院共照中心：08-7363011
+                    </p>
+                </div>
+                <div class="callout callout-teal" style="margin:0;">
+                    <div class="callout-title text-sm" style="color: var(--teal);">▍ 屏東縣南北輔具資源中心</div>
+                    <p class="text-xs leading-relaxed">
+                        <strong>北區輔具中心 (屏東市)：</strong>08-7365455<br>
+                        <strong>南區輔具中心 (潮州鎮)：</strong>08-7890608<br>
+                        提供行動與感官輔具評估、租借及申辦補助。
+                    </p>
+                </div>
+                <div class="callout callout-cream" style="margin:0;">
+                    <div class="callout-title text-sm" style="color: var(--gold);">▍ 屏東縣社區營養推廣中心</div>
+                    <p class="text-xs leading-relaxed">
+                        專業高齡營養指導與部落講座巡迴，提供銀髮膳食質地調整建議。<br>
+                        <strong>諮詢熱線：</strong>08-7370002
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 附錄五、實務工作表單 -->
+        <section id="forms" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--ink-soft);"><span>APPENDIX 05</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">附錄五、實務工作表單範本</h2>
+                <div class="h-1 w-16" style="background: var(--ink-soft);"></div>
+            </div>
+
+            <h3 class="serif text-lg font-bold mb-3">【表單一】長者內在能力（ICOPE）評估表</h3>
+            <div class="overflow-x-auto mb-8">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th class="w-32">評估項目</th>
+                            <th>施測紀錄與計分指標</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>受評長者姓名</td><td>＿＿＿＿＿＿＿＿ (性別：□ 男  □ 女) ； 出生： ＿＿ 年 ＿＿ 月 ＿＿ 日</td></tr>
+                        <tr><td>聯絡資訊</td><td>電話：＿＿＿＿＿＿＿＿  /  住址：屏東縣＿＿＿＿鄉鎮市＿＿＿＿＿</td></tr>
+                        <tr><td>長者量六力 LINE</td><td>□ 已協助加入並完成綁定 (綁定代碼：＿＿＿＿＿＿＿＿)</td></tr>
+                        <tr><td>【認知】3物重複</td><td>正常：□ 重複3項物品與定向答對 ； 異常：□ 任一答錯 (複評 BHT： ＿ 分)</td></tr>
+                        <tr><td>【行動】椅子起身5次</td><td>正常：□ ≤ 12 秒 ； 異常：□ > 12 秒 或無法完成 (秒數： ＿ 秒 / 複評 SPPB： ＿ 分)</td></tr>
+                        <tr><td>【營養】體重食慾</td><td>正常：□ 飲食穩定 ； 異常：□ 三個月內體重下降>3kg或食慾不良 (複評 MNA-SF： ＿ 分)</td></tr>
+                        <tr><td>【視力】日常視物</td><td>正常：□ 視物無礙 ； 異常：□ 視物模糊、雙眼落差大、紅腫痛</td></tr>
+                        <tr><td>【聽力】耳語氣音</td><td>正常：□ 可清楚對話 ； 異常：□ 無法聽清耳語或搓指音</td></tr>
+                        <tr><td>【憂鬱】情緒檢視</td><td>正常：□ 情緒穩定 ； 異常：□ 過去兩週常感沮喪或失去興趣 (複評 GDS-15： ＿ 分)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="serif text-lg font-bold mb-3">【表單二】屏東縣長者功能介入與資源轉介單</h3>
+            <div class="overflow-x-auto">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th class="w-32">轉介與照護欄位</th>
+                            <th>實務填載重點</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>轉出機構</td><td>屏東縣 ＿＿＿＿＿＿＿＿＿＿＿  經辦同仁： ＿＿＿＿＿＿ (職稱：＿＿＿＿)</td></tr>
+                        <tr><td>預計轉入單位</td><td>□ 醫療院所(＿＿＿＿科)  □ 輔具中心  □ 失智共照  □ 社區營養  □ 1966長照評估</td></tr>
+                        <tr><td>轉介主訴與原因</td><td>長者於 ＿＿ 面向檢測異常，分數：＿＿＿＿，日常生活已產生 ＿＿＿＿ 影響，需進一步介入。</td></tr>
+                        <tr><td>已提供之處置</td><td>□ 已發放衛教單張  □ 已告知防跌與飲食建議  □ 已登入系統追蹤</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 附錄六、常見問題 -->
+        <section id="qa" class="section-anchor mb-20">
+            <div class="mb-8">
+                <span class="chapter-pill" style="color: var(--ink-soft);"><span>APPENDIX 06</span></span>
+                <h2 class="serif text-3xl lg:text-4xl font-bold mt-4 mb-2">附錄六、常見問題 Q&amp;A</h2>
+                <div class="h-1 w-16" style="background: var(--ink-soft);"></div>
+            </div>
+            <p class="text-sm leading-loose mb-6 text-[var(--ink-soft)]">
+                收錄第一線工作夥伴施測與管理時最常見的問題，點選各項可展開閱讀：
+            </p>
+            <div id="qa-content"></div>
+        </section>
+
+        <footer class="mt-16 pt-8 border-t border-[var(--line)] text-center text-xs text-[var(--ink-muted)] leading-loose pb-16">
+            <div class="serif text-base mb-2" style="color: var(--green);">屏東縣 ICOPE 實務手冊</div>
+            <div>評估 ‧ 介入 ‧ 轉介 ‧ 追蹤 ‧ 中華民國 115 年修訂版</div>
+            <div class="mt-3">資料來源：衛生福利部國民健康署、屏東縣政府長期照護處、屏東縣政府衛生局</div>
+            <div class="mt-6 text-[10px] tracking-widest opacity-70">— PINGTUNG COUNTY GOVERNMENT —</div>
+        </footer>
+
+    </div>
+</main>
+
+<button id="scroll-top" aria-label="回頂端">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script>
+// 屏東縣 4 大分區
+const PINGTUNG_DISTRICTS = ["屏北區", "屏中區", "屏南區", "恆春半島區"];
+
+// 33 鄉鎮市衛生所完整資訊與 ICOPE 篩檢時間
+const HEALTH_CENTERS = [
+    {"district": "屏北區", "name": "屏東市衛生所", "addr": "屏東縣屏東市自由路272號", "phone": "08-7362031", "times": "每週二、四 上午 09:00-11:30 (公衛門診時段辦理)"},
+    {"district": "屏北區", "name": "九如鄉衛生所", "addr": "屏東縣九如鄉九如路二段142號", "phone": "08-7392131", "times": "每週三 上午 08:30-11:30"},
+    {"district": "屏北區", "name": "里港鄉衛生所", "addr": "屏東縣里港鄉過江路1號", "phone": "08-7752044", "times": "每週四 上午 09:00-11:00"},
+    {"district": "屏北區", "name": "高樹鄉衛生所", "addr": "屏東縣高樹鄉興中路314號", "phone": "08-7962054", "times": "每週二 下午 14:00-16:00"},
+    {"district": "屏北區", "name": "鹽埔鄉衛生所", "addr": "屏東縣鹽埔鄉新圍村新中路12號", "phone": "08-7932130", "times": "每週一 上午 08:30-11:30"},
+    {"district": "屏北區", "name": "長治鄉衛生所", "addr": "屏東縣長治鄉進興村中興路1號", "phone": "08-7362243", "times": "每週五 上午 09:00-11:30"},
+    {"district": "屏北區", "name": "麟洛鄉衛生所", "addr": "屏東縣麟洛鄉中山路28號", "phone": "08-7222340", "times": "每週三 下午 14:00-16:00"},
+    {"district": "屏北區", "name": "三地門鄉衛生所", "addr": "屏東縣三地門鄉三地村中正路二段100號", "phone": "08-7991312", "times": "部落文健站巡迴服務，可預約到診所"},
+    {"district": "屏北區", "name": "霧臺鄉衛生所", "addr": "屏東縣霧臺鄉霧台村神山巷73號", "phone": "08-7902231", "times": "預約制巡迴服務，請先去電諮詢"},
+
+    {"district": "屏中區", "name": "萬丹鄉衛生所", "addr": "屏東縣萬丹鄉萬丹路一段123號", "phone": "08-7772032", "times": "每週二 上午 09:00-11:30"},
+    {"district": "屏中區", "name": "內埔鄉衛生所", "addr": "屏東縣內埔鄉廣興路512號", "phone": "08-7792014", "times": "每週二、五 上午 08:30-11:30"},
+    {"district": "屏中區", "name": "竹田鄉衛生所", "addr": "屏東縣竹田鄉中正路28號", "phone": "08-7711463", "times": "每週四 上午 09:00-11:30"},
+    {"district": "屏中區", "name": "萬巒鄉衛生所", "addr": "屏東縣萬巒鄉中正路32號", "phone": "08-7831102", "times": "每週一 下午 14:00-16:00"},
+    {"district": "屏中區", "name": "潮州鎮衛生所", "addr": "屏東縣潮州鎮中山路185號", "phone": "08-7882046", "times": "每週一、三 上午 08:30-11:30"},
+    {"district": "屏中區", "name": "新埤鄉衛生所", "addr": "屏東縣新埤鄉新埤村中正路37號", "phone": "08-7971241", "times": "每週四 下午 14:00-16:00"},
+    {"district": "屏中區", "name": "瑪家鄉衛生所", "addr": "屏東縣瑪家鄉佳義村泰平路81號", "phone": "08-7991732", "times": "文健站預約巡迴，衛生所週二上午"},
+    {"district": "屏中區", "name": "泰武鄉衛生所", "addr": "屏東縣泰武鄉佳平村佳平巷92號", "phone": "08-7831442", "times": "衛生所每週五 上午 09:00-11:00"},
+    {"district": "屏中區", "name": "來義鄉衛生所", "addr": "屏東縣來義鄉古樓村中正路20號", "phone": "08-7850231", "times": "每週三 上午 09:00-11:30"},
+
+    {"district": "屏南區", "name": "東港鎮衛生所", "addr": "屏東縣東港鎮船頭路1號之5", "phone": "08-8325150", "times": "每週二、四 上午 08:30-11:30"},
+    {"district": "屏南區", "name": "新園鄉衛生所", "addr": "屏東縣新園鄉仙吉路152號", "phone": "08-8681242", "times": "每週三 上午 09:00-11:30"},
+    {"district": "屏南區", "name": "崁頂鄉衛生所", "addr": "屏東縣崁頂鄉崁頂路89號", "phone": "08-8631162", "times": "每週一 下午 14:00-16:00"},
+    {"district": "屏南區", "name": "南州鄉衛生所", "addr": "屏東縣南州鄉仁里路10號", "phone": "08-8642142", "times": "每週四 上午 09:00-11:00"},
+    {"district": "屏南區", "name": "林邊鄉衛生所", "addr": "屏東縣林邊鄉美華路171號", "phone": "08-8752042", "times": "每週二 上午 08:30-11:00"},
+    {"district": "屏南區", "name": "佳冬鄉衛生所", "addr": "屏東縣佳冬鄉佳和路99號", "phone": "08-8662143", "times": "每週三 上午 09:00-11:30"},
+    {"district": "屏南區", "name": "琉球鄉衛生所", "addr": "屏東縣琉球鄉中正路212號", "phone": "08-8612513", "times": "每週四 上午 09:00-11:30 (離島友善專診)"},
+    {"district": "屏南區", "name": "枋寮鄉衛生所", "addr": "屏東縣枋寮鄉德興路二段10號", "phone": "08-8782042", "times": "每週三 下午 14:00-16:30"},
+    {"district": "屏南區", "name": "春日鄉衛生所", "addr": "屏東縣春日鄉春日村中正路2號", "phone": "08-8790142", "times": "配合部落文健站排程，可先去電預約"},
+
+    {"district": "恆春半島區", "name": "車城鄉衛生所", "addr": "屏東縣車城鄉福興村福興路1號", "phone": "08-8821242", "times": "每週五 上午 09:00-11:30"},
+    {"district": "恆春半島區", "name": "恆春鎮衛生所", "addr": "屏東縣恆春鎮天文路3之1號", "phone": "08-8892042", "times": "每週一、四 上午 09:00-11:30"},
+    {"district": "恆春半島區", "name": "滿州鄉衛生所", "addr": "屏東縣滿州鄉滿州村中山路27號", "phone": "08-8801124", "times": "每週二 上午 09:00-11:00"},
+    {"district": "恆春半島區", "name": "枋山鄉衛生所", "addr": "屏東縣枋山鄉莿桐路1之11號", "phone": "08-8761142", "times": "每週三 下午 14:00-16:00"},
+    {"district": "恆春半島區", "name": "獅子鄉衛生所", "addr": "屏東縣獅子鄉楓林村楓林二巷5之1號", "phone": "08-8771142", "times": "配合偏鄉巡迴定點服務辦理"},
+    {"district": "恆春半島區", "name": "牡丹鄉衛生所", "addr": "屏東縣牡丹鄉石門村石門路1之2號", "phone": "08-8831032", "times": "配合衛生所公衛巡迴及文健站服務"}
+];
+
+// 屏東縣 115 年特約評估醫事機構名單
+const UNITS_DATA = {
+    "屏北區": [
+        {"name": "屏東榮民總醫院", "level": "醫院", "phone": "08-7557885", "addr": "屏東縣屏東市榮總東路1號"},
+        {"name": "衛生福利部屏東醫院", "level": "醫院", "phone": "08-7363011 #2185", "addr": "屏東縣屏東市自由路270號"},
+        {"name": "屏東基督教醫院", "level": "醫院", "phone": "08-7368686 #6122", "addr": "屏東縣屏東市大連路60號"},
+        {"name": "寶建醫療社團法人寶建醫院", "level": "醫院", "phone": "08-7665995", "addr": "屏東縣屏東市中山路123號"},
+        {"name": "屏東市衛生所", "level": "健康服務中心/衛生所", "phone": "08-7362031", "addr": "屏東縣屏東市自由路272號"},
+        {"name": "弘安藥局", "level": "藥局", "phone": "08-7235555", "addr": "屏東縣屏東市民生路101號"},
+        {"name": "高樹鄉衛生所", "level": "健康服務中心/衛生所", "phone": "08-7962054", "addr": "屏東縣高樹鄉興中路314號"},
+        {"name": "里港鄉衛生所", "level": "健康服務中心/衛生所", "phone": "08-7752044", "addr": "屏東縣里港鄉過江路1號"}
+    ],
+    "屏中區": [
+        {"name": "屏東秀傳醫院", "level": "醫院", "phone": "08-7223000", "addr": "屏東縣屏東市瑞光路三段103號"},
+        {"name": "潮州鎮衛生所", "level": "健康服務中心/衛生所", "phone": "08-7882046", "addr": "屏東縣潮州鎮中山路185號"},
+        {"name": "茂隆骨科醫院", "level": "醫院", "phone": "08-7801888", "addr": "屏東縣潮州鎮延平路168號"},
+        {"name": "萬丹鄉衛生所", "level": "健康服務中心/衛生所", "phone": "08-7772032", "addr": "屏東縣萬丹鄉萬丹路一段123號"},
+        {"name": "內埔鄉衛生所", "level": "健康服務中心/衛生所", "phone": "08-7792014", "addr": "屏東縣內埔鄉廣興路512號"},
+        {"name": "大康藥局", "level": "藥局", "phone": "08-7893111", "addr": "屏東縣潮州鎮新生路45號"}
+    ],
+    "屏南區": [
+        {"name": "安泰醫療社團法人安泰醫院", "level": "醫院", "phone": "08-8329966", "addr": "屏東縣東港鎮中正路一段210號"},
+        {"name": "輔英科技大學附設醫院", "level": "醫院", "phone": "08-8323146 #3322", "addr": "屏東縣東港鎮中山路5號"},
+        {"name": "東港鎮衛生所", "level": "健康服務中心/衛生所", "phone": "08-8325150", "addr": "屏東縣東港鎮船頭路1號之5"},
+        {"name": "琉球鄉衛生所", "level": "健康服務中心/衛生所", "phone": "08-8612513", "addr": "屏東縣琉球鄉中正路212號"},
+        {"name": "枋寮鄉衛生所", "level": "健康服務中心/衛生所", "phone": "08-8782042", "addr": "屏東縣枋寮鄉德興路二段10號"}
+    ],
+    "恆春半島區": [
+        {"name": "恆春基督教醫院", "level": "醫院", "phone": "08-8892293 #214", "addr": "屏東縣恆春鎮恆公路96號"},
+        {"name": "衛生福利部恆春旅遊醫院", "level": "醫院", "phone": "08-8892704 #112", "addr": "屏東縣恆春鎮天文路10號"},
+        {"name": "恆春鎮衛生所", "level": "健康服務中心/衛生所", "phone": "08-8892042", "addr": "屏東縣恆春鎮天文路3之1號"},
+        {"name": "車城鄉衛生所", "level": "健康服務中心/衛生所", "phone": "08-8821242", "addr": "屏東縣車城鄉福興村福興路1號"},
+        {"name": "獅子鄉衛生所", "level": "健康服務中心/衛生所", "phone": "08-8771142", "addr": "屏東縣獅子鄉楓林村楓林二巷5之1號"}
+    ]
+};
+
+// 屏東縣轉介資源名冊
+const REFERRALS_DATA = [
+    {"name": "屏東縣政府長期照護處 (總照管中心)", "district": "屏中區", "cat": "長照中心", "domains": ["長照"], "addr": "屏東縣屏東市自由路272號", "phone": "1966 或 08-7320415", "desc": "統籌全縣長照 2.0 申請與照管專員評估核定，提供居家服務、交通接送、輔具與喘息補助。"},
+    {"name": "屏東縣長期照護處 - 潮州分站", "district": "屏中區", "cat": "長照中心", "domains": ["長照"], "addr": "屏東縣潮州鎮中山路185號", "phone": "1966", "desc": "服務屏中生活圈之長者長照個案評估與管理服務。"},
+    {"name": "屏東縣長期照護處 - 恆春分站", "district": "恆春半島區", "cat": "長照中心", "domains": ["長照"], "addr": "屏東縣恆春鎮天文路3之1號", "phone": "1966", "desc": "恆春、車城、滿州及牡丹等極偏與離島生活圈長照需求整合。"},
+    {"name": "屏東基督教醫院失智共照中心", "district": "屏北區", "cat": "失智共照", "domains": ["認知"], "addr": "屏東縣屏東市大連路60號", "phone": "08-7368686", "desc": "協助屏北區長者失智診斷確診、轉介失智社區服務據點與家屬心理支持。"},
+    {"name": "東港安泰醫院失智共照中心", "district": "屏南區", "cat": "失智共照", "domains": ["認知"], "addr": "屏東縣東港鎮中正路一段210號", "phone": "08-8329966", "desc": "服務屏南與小琉球地區，引導疑似認知障礙長輩就診評估。"},
+    {"name": "屏東縣社區營養推廣中心 (總中心)", "district": "屏中區", "cat": "營養中心", "domains": ["營養"], "addr": "屏東縣屏東市自由路272號", "phone": "08-7370002", "desc": "高齡長輩營養不良風險評估(MNA-SF)、肌少症改善膳食指導與原鄉、社區巡迴。"},
+    {"name": "屏東縣社區心理衛生中心 - 屏東市總部", "district": "屏北區", "cat": "心衛中心", "domains": ["憂鬱"], "addr": "屏東縣屏東市自由路272號", "phone": "08-7373005", "desc": "提供高齡心理諮商門診、老年憂鬱情緒篩檢與支持性成長團體。"},
+    {"name": "屏東縣社區心理衛生中心 - 潮州分部", "district": "屏中區", "cat": "心衛中心", "domains": ["憂鬱"], "addr": "屏東縣潮州鎮新生路", "phone": "08-7890608", "desc": "提供屏中生活圈民眾與高齡照顧家屬免費諮商方案。"},
+    {"name": "屏東縣社區心理衛生中心 - 恆春分部", "district": "恆春半島區", "cat": "心衛中心", "domains": ["憂鬱"], "addr": "屏東縣恆春鎮", "phone": "08-8892042", "desc": "偏鄉老年心理諮詢與部落心理衛生宣導。"},
+    {"name": "屏東縣北區輔具資源中心", "district": "屏北區", "cat": "輔具中心", "domains": ["輔具", "行動"], "addr": "屏東縣屏東市建豐路180巷35號", "phone": "08-7365455", "desc": "評估高齡者防跌輔具、特約租借、視聽覺輔具試配與身障補助。"},
+    {"name": "屏東縣南區輔具資源中心", "district": "屏中區", "cat": "輔具中心", "domains": ["輔具", "行動"], "addr": "屏東縣潮州鎮三星里三星路39號", "phone": "08-7890608", "desc": "服務屏南與恆春生活圈，提供無障礙居家空間評估與輔具配置指導。"},
+    {"name": "屏東市國民運動中心", "district": "屏北區", "cat": "運動中心", "domains": ["行動"], "addr": "屏東縣屏東市勝利東路50號", "phone": "08-7361111", "desc": "不定期推出「銀髮健康肌力班」與適合高齡之低強度平衡防跌操。"},
+    {"name": "恆春半島運動中心", "district": "恆春半島區", "cat": "運動中心", "domains": ["行動"], "addr": "屏東縣恆春鎮天文路", "phone": "請洽中心", "desc": "提供在地銀髮長輩體能訓練、平衡體感操等預防衰弱課程。"}
+];
+
+// 六大面向操作流程（初、複、計畫、追蹤）
+const DOMAINS = [
+    {
+        "id": "cognition",
+        "icon": "🧠",
+        "name": "一、認知功能 (Cognition)",
+        "color": "#4C1D95",
+        "intro": "認知功能為長輩自我生活打理與用藥安全的根基，早期篩檢輕度認知功能障礙（MCI），可有效預防失智延緩退化。",
+        "stages": [
+            {"name": "初評階段", "color": "var(--green)", "content": "1. 記憶力：請長輩重複記下「鉛筆、汽車、書」三項物品，一分鐘後請其複述。 2. 定向力：詢問「今天是幾年幾月幾號？」及「您現在身在何處？」", "decision": "兩大題皆答對 → 正常。 任一題答錯 → 進入複評。"},
+            {"name": "複評階段", "color": "var(--purple)", "content": "使用標準 BHT（腦適能測驗）或 AD8（極早期失智症篩檢量表）擇一進行細部量測。", "decision": "BHT ≥ 10 或 AD8 ≤ 1 → 正常。 BHT ≤ 9 或 AD8 ≥ 2 → 判定認知衰退。"},
+            {"name": "計畫介入", "color": "var(--burgundy)", "content": "1. 衛教：日常多玩牌、桌遊、維持社交、學習新技能與規律有氧。 2. 轉介：屏東基督教醫院、部立屏東醫院等神經內科。 3. 社區：轉介各失智據點。", "decision": "開立轉介單並記錄登載追蹤。"},
+            {"name": "追蹤後測", "color": "var(--orange)", "content": "30-60 天內電訪確認是否前往醫療院所就診確診。3-6 個月後重測 BHT 評估改善狀況。", "decision": "指標維持或進步 → 結案。 持續退化 → 引導轉介失智症共照。"}
+        ]
+    },
+    {
+        "id": "mobility",
+        "icon": "🚶",
+        "name": "二、行動功能 (Mobility)",
+        "color": "#1E4620",
+        "intro": "肌力與平衡能力的缺損是跌倒與高齡骨折的最大兇手，早期阻力運動介入可有效逆轉衰弱與肌少症。",
+        "stages": [
+            {"name": "初評階段", "color": "var(--green)", "content": "雙手抱胸椅子起身測試：連續起立、坐下 5 次。評估所需時間是否大於 12 秒。", "decision": "≤ 12 秒 → 正常。 > 12 秒 或無法完成 → 進入複評。"},
+            {"name": "複評階段", "color": "var(--purple)", "content": "施測 SPPB 簡易身體表現量表（包括平衡測驗、4公尺步速、椅起坐下時間）。", "decision": "SPPB ≥ 10 → 正常。 SPPB ≤ 9 → 判定行動衰弱。"},
+            {"name": "計畫介入", "color": "var(--burgundy)", "content": "1. 衛教：彈力帶抗阻力訓練、每日補充足量優質蛋白。 2. 轉介：復健科門診或物理治療所指導。 3. 社區：參與關懷據點肌力訓練課程。", "decision": "環境防跌宣導，勾選進入追蹤。"},
+            {"name": "追蹤後測", "color": "var(--orange)", "content": "30-60 天內電訪長輩居家防跌改善。3 個月後重新測量椅起 5 次所需秒數與 SPPB。", "decision": "若 SPPB 回升 ≥ 10 → 順利結案。 仍 ≤ 6 → 加強轉介。"}
+        ]
+    },
+    {
+        "id": "nutrition",
+        "icon": "🍱",
+        "name": "三、營養功能 (Nutrition)",
+        "color": "#B23B00",
+        "intro": "營養不良是引發長者免疫力低下、肌少與失能的主因。必須積極關注其食慾、餐量與近期體重下滑警訊。",
+        "stages": [
+            {"name": "初評階段", "color": "var(--green)", "content": "1. 過去三個月內，有無食慾不振或飲食困難？ 2. 過去三個月內，有無體重在無意間減少大於等於 3 公斤？", "decision": "兩題皆答「否」→ 正常。 任一題答「是」→ 進入複評。"},
+            {"name": "複評階段", "color": "var(--purple)", "content": "使用 MNA-SF（迷你營養評估表短版）進行 6 大指標計分。", "decision": "12-14 分 → 正常。 8-11 分 → 具營養不良風險。 0-7 分 → 營養不良。"},
+            {"name": "計畫介入", "color": "var(--burgundy)", "content": "1. 衛教：調整膳食（豆魚蛋肉每餐吃足）、多水分。 2. 轉介：屏東縣社區營養推推廣中心。 3. 牙口問題：牙科門診假牙評估。", "decision": "納入追蹤，低收個案協助申辦社區送餐。"},
+            {"name": "追蹤後測", "color": "var(--orange)", "content": "30-60 天電訪飲食調整配合度。3 個月後複測 MNA-SF 並追蹤體重是否穩定回升。", "decision": "體重持續下滑且 MNA-SF 未改善 → 轉介就醫。"}
+        ]
+    },
+    {
+        "id": "vision",
+        "icon": "👁", "name": "四、視力功能 (Vision)", "color": "#8B1E1E", "intro": "白內障、黃斑部病變與青光眼會增加高齡者跌倒與服藥錯誤之風險，年長者需定期安排專業眼科檢查。",
+        "stages": [
+            {"name": "初評階段", "color": "var(--green)", "content": "主觀詢問：日常看報紙、看電視、看人臉是否覺得模糊吃力？", "decision": "無主訴 → 正常。 主訴有視物模糊、近期惡化 → 進入複評判定。"},
+            {"name": "複評階段", "color": "var(--purple)", "content": "本面向無特定複評量表，直接依日常生活影響與惡化病程判定。", "decision": "影響日常或半年內視力突然暴跌 → 直接判定異常。"},
+            {"name": "計畫介入", "color": "var(--burgundy)", "content": "1. 衛教：防強光照射、居家照明提升。 2. 轉介：本縣眼科診所、特約配鏡驗光所。 3. 急性警訊：單眼刺痛紅腫立即就診。", "decision": "提供眼科特約名冊並開立轉介。"},
+            {"name": "追蹤後測", "color": "var(--orange)", "content": "30-60 天後電訪詢問是否前往眼科檢查，是否完成治療或完成配鏡。", "decision": "完成就醫且生活改善 → 年度常規篩檢。"}
+        ]
+    },
+    {
+        "id": "hearing",
+        "icon": "👂", "name": "五、聽力功能 (Hearing)", "color": "#0F766E", "intro": "聽力障礙易讓長者產生溝通壁壘、產生自卑、憂鬱甚至加速認知退化與社交孤立。",
+        "stages": [
+            {"name": "初評階段", "color": "var(--green)", "content": "耳語測試 / 搓指測試：於安静空間輕聲對話測試，並詢問日常社交是否常因聽不清而感到困擾。", "decision": "應答正常 → 正常。 無法聽清輕聲或應答吃力 → 進入複評判定。"},
+            {"name": "複評階段", "color": "var(--purple)", "content": "依臨床溝通表現及日常生活社交影響度判定，無特定分數型量表。", "decision": "確認已有聽損且干擾日常溝通 → 判定異常。"},
+            {"name": "計畫介入", "color": "var(--burgundy)", "content": "1. 衛教：耳道護理、說話面對面放慢語速。 2. 轉介：耳鼻喉科。 3. 輔具：轉介南北區輔具資源中心評估配戴助聽器。", "decision": "提供輔具資源補助資訊。"},
+            {"name": "追蹤後測", "color": "var(--orange)", "content": "30-60 天內電訪追蹤是否前往耳鼻喉科檢查。3-6 個月後測詢問是否能正常社交溝通。", "decision": "完成就診或配戴助聽器適應良好 → 結案。"}
+        ]
+    },
+    {
+        "id": "depression",
+        "icon": "💭", "name": "六、憂鬱情緒 (Depression)", "color": "#7C3AED", "intro": "高齡者憂鬱症狀常伴隨失眠、多病、自律神經失調，容易被誤認為純身體機能問題，須敏感詢問、主動傾聽。",
+        "stages": [
+            {"name": "初評階段", "color": "var(--green)", "content": "1. 過去兩週，您是否常感到情緒低落、沮喪或沒有希望？ 2. 過去兩週，您是否常感到對日常事物失去興趣或樂趣？", "decision": "兩題皆答「否」→ 正常。 任一題答「是」→ 進入複評。"},
+            {"name": "複評階段", "color": "var(--purple)", "content": "使用 GDS-15 老人憂鬱量表（共15題，是非題形式，由長輩回答近一週感受）。", "decision": "0-4 分 → 正常。 5-9 分 → 輕度憂鬱傾向。 ≥ 10 分 → 重度憂鬱傾向。"},
+            {"name": "計畫介入", "color": "var(--burgundy)", "content": "1. 衛教：傾聽陪伴、維持規律睡眠、多參與社區據點。 2. 轉介：本縣社區心理衛生中心、身心科。 3. 自殺警訊：立即通報 1925 處置。", "decision": "5分以上即列入異常名單，高風險個案當場危機通報。"},
+            {"name": "追蹤後測", "color": "var(--orange)", "content": "30-60 天關懷輔導，確認有無規律就醫。3 個月後重測 GDS-15。", "decision": "分數回歸正常或症狀緩解 → 結案。 仍持續高分或自傷風險未退 → 持續轉介與家長支持。"}
+        ]
+    }
+];
+
+// 常見施測誤區數據
+const ERRORS_DATA = [
+    ["家屬代勞搶答", "長者實際認知與記憶分數失真、無法反映真實情況", "應請家屬或照服同仁迴避，引導由長者本人直接獨立作答"],
+    ["椅子高度與類型不合規", "使用有輪辦公椅容易引發滑動、椅背過低影響施測安全", "務必選用高度約 45 公分、無滾輪且無靠手之靠牆穩固椅子"],
+    ["椅起起身代計秒數", "大聲計數會造成長者急躁焦慮而縮短或打亂原有力道", "施測者僅在心中或以碼錶無聲計時，施測完畢再說明時間秒數"],
+    ["GDS-15 於公開場所施測", "長者對於大庭廣眾表達內在悲傷、負面情緒產生顧慮而說謊", "務必帶往隱私、安靜的個別諮商室或小空間進行施測"],
+    ["未經複評即判定異常", "流程失當，容易將因當下緊張失誤的長者標籤化為異常", "初評異常者，必須確實完成複評標準量表，方能產出臨床異常診斷"],
+    ["聽力測試環境吵雜", "背景電扇聲或廣播噪音蓋過耳語測試，造成假性聽力退化", "選擇關閉門窗、無噪音干擾之室內安靜空間完成測試"],
+    ["體重數據僅採長者自述", "高齡長輩常對近期體重下滑無自覺，造成 MNA-SF 量表偏高失真", "施測時儘可能在場實測，若僅採自述，必須在表單備註"]
+];
+
+// 六大面向衛教數據
+const HEALTH_ED_DATA = [
+    {
+        "domain": "一、認知功能保健", "color": "var(--purple)",
+        "normal": ["天天動腦：參與部落或社區閱讀、棋藝、算數或記憶挑戰。", "飲食保養：提倡地中海飲食，多橄欖油、深綠色蔬菜、原形食物。", "社交活躍：不要孤立自己，每週去部落文健站或社區據點聊天、活動。"],
+        "abnormal": ["安排到失智共照中心或精神專科門診做進一步神經認知確診。", "規律用藥，可備妥大字標示藥盒防止漏藥。", "家屬給予高包容、不責備，防止失智情緒問題。"],
+        "local": "屏東基督教醫院、部立屏東醫院及東港安泰醫院皆設有失智症共同照護中心與失智據點，可提供專業認知引導與家庭照顧者舒壓課程。"
+    },
+    {
+        "domain": "二、行動與防跌保健", "color": "var(--green)",
+        "normal": ["阻力訓練：在家多做手扶穩椅子「起立坐下」訓練、手拿輕沙包抬腿。", "飲食補給：攝取足夠魚、蛋、肉類與豆腐，維持良好肌肉質量。", "曬太陽：每日晨間散步並曝曬 15 分鐘，幫助體內維生素 D 生成。"],
+        "abnormal": ["安排復健專科檢查，排除嚴重退化性關節炎或骨折風險。", "檢視居家環境，移除地板雜物、鋪設止滑地墊、加裝安全扶手。", "尋求南北區輔具資源中心提供行動拐杖或助行器試配。"],
+        "local": "可向屏東市國民運動中心或各地「銀髮健身俱樂部」諮詢適合長輩的低強度核心防跌運動，保持身體平衡與敏捷。"
+    },
+    {
+        "domain": "三、高齡營養保健", "color": "var(--orange)",
+        "normal": ["「吃得下、吃得對、吃得夠、吃得巧」：攝取多種類的新鮮原型食物。", "確保牙齒咬合沒問題，每半年主動看一次牙科。", "每日飲水量維持在體重(kg) x 30 c.c.，補充足夠水分。"],
+        "abnormal": ["少量多餐，若胃口不佳，可將食材烹煮得較為軟爛或改以濃稠湯品補充能量。", "諮詢專業臨床營養師，依體檢報告調配專屬高蛋白營養點心。", "若伴隨吞嚥困難、常嗆咳，應先找耳鼻喉科或語言治療師進行評估。"],
+        "local": "屏東縣社區營養推廣中心提供免費的長輩個人膳食計畫、高齡食譜設計指導與偏鄉原鄉專線諮詢服務（08-7370002）。"
+    },
+    {
+        "domain": "四、高齡視力保健", "color": "var(--burgundy)",
+        "normal": ["每半年至一年主動接受一次眼科門診精密眼底檢查。", "多補充深綠色蔬菜與具抗氧化性質的葉黃素食物。", "日常看電視或光線刺眼處，應配戴合適眼鏡或太陽眼鏡保護。"],
+        "abnormal": ["儘速至眼科門診檢查有無白內障、青光眼、或糖尿病引發之視網膜病變。", "定期至合規特約配鏡中心配戴最適合當前眼球折射的老花眼镜。", "居家生活處，走廊、廁所及床邊加設感應夜燈，減少黑暗中跌倒風險。"],
+        "local": "可關注本縣巡迴視力檢測專車的部落/偏鄉出車時程，就近完成檢查；並可向南、北輔具資源中心諮詢低視能語音或放大輔具。"
+    },
+    {
+        "domain": "五、高齡聽力與溝通", "color": "#0F766E",
+        "normal": ["避免長時間置身於喧囂噪雜或爆音環境。", "控制良好血壓與血糖（微血管硬化會加速內耳神經萎縮衰退）。", "清潔耳朵避免使用堅硬器具，防止耳膜受損。"],
+        "abnormal": ["前往耳鼻喉科門診，確認聽力障礙原因（排除中耳炎、耳垢栓塞等急性疾病）。", "向本縣輔具中心申請合適助聽器評估與試戴、申請政府輔具補助款。", "與聽損長輩溝通時，請面對面、放慢說話速度，字句清晰，多點耐心。"],
+        "local": "聽力評估與補助政策可向屏東縣北區輔具中心（08-7365455）或南區輔具中心（08-7890608）洽詢與免費申請服務。"
+    },
+    {
+        "domain": "六、老年憂鬱與心理健康", "color": "#7C3AED",
+        "normal": ["鼓勵保持規律生活作息，養成早睡早起、晨間活動好習慣。", "積極參加部落文健站、社區共餐，與晚輩或朋友傾訴心事。", "學習簡單的深呼吸或冥想放鬆心神。"],
+        "abnormal": ["正常化長輩心理情緒需求：『心情低落不是個人軟弱，生病需要醫療介入』。", "就診身心科門診，或致電本縣各分區社區心理衛生中心預約免費心理師商談。", "一旦出現自殺或自傷悲觀意圖，必須 24 小時寸步不離並立刻通報 1925。"],
+        "local": "屏東縣社區心理衛生中心設有屏東市總部、潮州分部、恆春分部。全縣長輩皆可就近透過衛生所媒合免費高齡心理諮商資源。"
+    }
+];
+
+// Q&A 數據
+const QA_DATA = [
+    ["Q1：如果受評長者在部落文健站，聽不懂國語，該怎麼施測？", "施測人員可多加運用部落族語翻譯人員或健康照護員在旁協助，並以最親切的在地語言（如排灣語、魯凱語或閩南語、客家語）一字一頓、放慢語速親自引導，施測時務必耐心等待，絕不代答。"],
+    ["Q2：長者如果無法站立、下肢無力，該如何進行椅子起身 5 次測試？", "若長者當下無法自主站立或在安全防禦下完成一次起立，評估者應停止施測椅起測試並於系統登錄分數（9999），判定為行動異常，並轉介至各輔具中心評估助行器具與復健。"],
+    ["Q3：屏東縣有哪些特約評估單位可以提供正式 ICOPE 服務？", "本手冊「附錄二」收錄了全縣評估特約名單。此外，全縣 33 鄉鎮市衛生所皆能提供一站式的專業評估與諮詢，長者可就近預約篩檢。"],
+    ["Q4：MNA-SF 營養評估表，若長輩不記得近三個月體重，該怎麼計算？", "現場應確實以磅秤實測體重。若長輩不記得過去三個月的精確體重，施測者可詢問「日常穿著的褲頭或裙帶是否明顯變鬆？」、「近期有沒有親友看您覺得您變瘦很多？」以客觀現象進行合理初判定。"],
+    ["Q5：如果發現長輩 GDS-15 老人憂鬱量表大於 10 分，甚至透露悲觀想法，該如何處置？", "此為重度高風險訊號，切勿讓長輩獨處！請主動陪伴關懷、傾聽其情緒，當場向家屬說明重要性。除引導前往身心科或心衛中心外，可協助直接致電 1925 安心專線取得 24 小時線上危機處置，並通報縣府。"],
+    ["Q6：後測（再次評估）的時機為何？所有項目都要重做嗎？", "後測一般訂於初評發現異常後的 3-6 個月。後測時，**僅需重新評估當初出現衰退異常之特定面向**即可（例如：當初僅行動異常，後測僅需重新施測椅起5次與SPPB），不需要六大面向全部重做，以減輕長輩施測壓力。"]
+];
+
+// KPI 計量定義 (品管指標分為 縣府指標 / 本手冊建言內部指標)
+const KPI_DEFS = [
+    {"key": "first_eval", "label": "首次評估覆蓋率", "color": "green", "target": 40, "helpNum": "當月首次完成 ICOPE 篩檢人數", "helpDen": "機構轄區分配之應檢目標數", "tier": "official"},
+    {"key": "follow_rate", "label": "異常個案追蹤率", "color": "orange", "target": 80, "helpNum": "30-60天內成功追蹤異常人數", "helpDen": "當期判定ICOPE異常個案數", "tier": "official"},
+    {"key": "post_rate", "label": "3-6個月後測完成率", "color": "green", "target": 50, "helpNum": "完成再次檢測（後測）人數", "helpDen": "當期應召回後測異常個案數", "tier": "official"},
+    {"key": "referral_rate", "label": "異常醫療轉介開立率", "color": "red", "target": 90, "helpNum": "開立就診/轉介單個案數", "helpDen": "複評判定異常之個案總數", "tier": "internal"},
+    {"key": "match_success", "label": "7日內轉介對接成功率", "color": "orange", "target": 70, "helpNum": "7日完成看診/輔具中心接洽數", "helpDen": "完成開立轉介單之個案數", "tier": "internal"}
+];
+
+// 轉譯工具
+const escapeHTML = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = q => document.querySelector(q);
+const $$ = q => Array.from(document.querySelectorAll(q));
+
+// 產生 Google Map 開啟按鈕
+const mapUrl = addr => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(addr);
+const mapBtnHTML = addr => addr ? `<a href="${mapUrl(addr)}" target="_blank" rel="noopener" class="map-btn">📍 在地圖開啟</a>` : '';
+
+// 進度條與選單動態控制
+window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+    document.getElementById('progress-bar').style.width = pct + '%';
+    document.getElementById('scroll-top').classList.toggle('show', h.scrollTop > 400);
+});
+
+document.getElementById('scroll-top').addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+// 手機選單開關
+document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+    document.getElementById('sidebar').style.transform = 'translateX(0)';
+    document.getElementById('sidebar-overlay').style.display = 'block';
+});
+document.getElementById('sidebar-overlay').addEventListener('click', () => {
+    document.getElementById('sidebar').style.transform = 'translateX(-100%)';
+    document.getElementById('sidebar-overlay').style.display = 'none';
+});
+$$('.sidebar-link').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 1024) {
+        document.getElementById('sidebar').style.transform = 'translateX(-100%)';
+        document.getElementById('sidebar-overlay').style.display = 'none';
+    }
+}));
+
+// 渲染分區統計
+function renderDistrictStats() {
+    const el = document.getElementById('district-stats');
+    if (!el) return;
+    const stats = PINGTUNG_DISTRICTS.map(d => ({
+        d, n: (UNITS_DATA[d] || []).length
+    }));
+    el.innerHTML = stats.map(s => `
+        <div class="bg-white border border-[var(--line)] rounded-md px-3 py-2 text-center">
+            <div class="text-xs text-[var(--ink-muted)]">${escapeHTML(s.d)}</div>
+            <div class="text-lg font-semibold serif" style="color: var(--green);">${s.n}<span class="text-xs ml-1">家特約</span></div>
+        </div>
+    `).join('');
+}
+
+// 渲染六大面向操作步驟
+function renderDomains() {
+    const el = document.getElementById('domains-content');
+    if (!el) return;
+    el.innerHTML = DOMAINS.map(d => `
+        <div id="${d.id}" class="section-anchor">
+            <div class="flex items-center gap-3 mb-3">
+                <span class="text-3xl" aria-hidden="true">${d.icon}</span>
+                <h3 class="serif text-2xl font-bold" style="color: ${d.color};">${escapeHTML(d.name)}</h3>
+            </div>
+            <p class="text-sm leading-loose mb-5 text-[var(--ink-soft)]">${escapeHTML(d.intro)}</p>
+            <div class="grid md:grid-cols-2 gap-3">
+                ${d.stages.map((s, i) => `
+                    <div class="flow-stage">
+                        <div class="flow-stage-header" style="background: ${s.color};">
+                            <span class="num-label text-xs opacity-80">ST-${String(i+1).padStart(2,'0')}</span>
+                            <span>${escapeHTML(s.name)}</span>
+                        </div>
+                        <div class="flow-stage-body">${escapeHTML(s.content)}</div>
+                        <div class="flow-stage-footer"><span class="font-semibold">判決對決：</span>${escapeHTML(s.decision)}</div>
+                    </div>
+                `).join('')}
+            </div>
+        </div>
+    `).join('');
+}
+
+// 渲染常見施測誤區
+function renderErrors() {
+    const tb = document.getElementById('errors-table');
+    if (!tb) return;
+    tb.innerHTML = ERRORS_DATA.map(r => `
+        <tr>
+            <td class="font-semibold text-xs" style="color: var(--burgundy);">${escapeHTML(r[0])}</td>
+            <td class="text-xs text-[var(--ink-soft)]">${escapeHTML(r[1])}</td>
+            <td class="text-xs font-medium" style="color: var(--green);">${escapeHTML(r[2])}</td>
+        </tr>
+    `).join('');
+}
+
+// 渲染衛教手風琴與摺疊
+function renderHealthEd() {
+    const el = document.getElementById('health-ed-content');
+    if (!el) return;
+    el.innerHTML = HEALTH_ED_DATA.map((h, i) => `
+        <div class="qa-item" data-idx="${i}">
+            <div class="qa-question">
+                <span style="color: ${h.color};">${escapeHTML(h.domain)}</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="qa-answer">
+                <div class="grid md:grid-cols-2 gap-3 mt-2">
+                    <div class="callout callout-green" style="margin:0;">
+                        <div class="callout-title text-xs" style="color: var(--green);">▍ 常規促進 ‧ 自我保健</div>
+                        <ul class="text-xs leading-relaxed space-y-1 list-disc list-inside">${h.normal.map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul>
+                    </div>
+                    <div class="callout callout-burgundy" style="margin:0;">
+                        <div class="callout-title text-xs" style="color: var(--burgundy);">▍ 異常介入 ‧ 就醫轉介</div>
+                        <ul class="text-xs leading-relaxed space-y-1 list-disc list-inside">${h.abnormal.map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul>
+                    </div>
+                </div>
+                <div class="callout callout-cream mt-3" style="margin-bottom:0;">
+                    <div class="callout-title text-xs" style="color: var(--gold);">▍ 屏東縣在地資源銜接</div>
+                    <p class="text-xs leading-relaxed text-[var(--ink-soft)]">${escapeHTML(h.local)}</p>
+                </div>
+            </div>
+        </div>
+    `).join('');
+    el.querySelectorAll('.qa-question').forEach(q => q.addEventListener('click', () => q.closest('.qa-item').classList.toggle('open')));
+}
+
+// 渲染 33 區衛生所
+function renderHealthCenters() {
+    const el = document.getElementById('health-centers-list');
+    if (!el) return;
+    el.innerHTML = HEALTH_CENTERS.map(r => `
+        <div class="hc-card">
+            <div class="flex items-start justify-between gap-2 mb-2">
+                <div>
+                    <span class="text-[10px] px-2 py-0.5 rounded font-semibold uppercase" style="background: var(--teal-bg); color: var(--teal);">${escapeHTML(r.district)}</span>
+                    <div class="serif font-bold text-base mt-1">${escapeHTML(r.name)}</div>
+                </div>
+                ${mapBtnHTML(r.addr)}
+            </div>
+            <div class="text-xs text-[var(--ink-soft)] mb-1">📍 ${escapeHTML(r.addr)}</div>
+            <div class="text-xs text-[var(--ink-soft)] mb-2">📞 聯絡電話：<span class="num-label font-semibold">${escapeHTML(r.phone)}</span></div>
+            <div class="text-xs leading-relaxed" style="background: var(--teal-bg); padding: 0.5rem 0.75rem; border-radius: 6px; border-left: 3px solid var(--teal);">
+                <span class="font-semibold" style="color: var(--teal);">篩檢辦理時段：</span>${escapeHTML(r.times)}
+            </div>
+        </div>
+    `).join('');
+}
+
+// 渲染問答
+function renderQA() {
+    const el = document.getElementById('qa-content');
+    if (!el) return;
+    el.innerHTML = QA_DATA.map((qa, i) => `
+        <div class="qa-item">
+            <div class="qa-question">
+                <span>${escapeHTML(qa[0])}</span>
+                <span class="icon">+</span>
+            </div>
+            <div class="qa-answer"><p class="text-xs leading-loose">${escapeHTML(qa[1])}</p></div>
+        </div>
+    `).join('');
+    el.querySelectorAll('.qa-question').forEach(q => q.addEventListener('click', () => q.closest('.qa-item').classList.toggle('open')));
+}
+
+// 特約機構篩檢搜尋機制
+let activeDistrict = '全部';
+let activeLevel = '全部';
+let unitQuery = '';
+const LEVEL_ORDER = ['全部', '醫院', '健康服務中心/衛生所', '藥局'];
+
+function renderFilters() {
+    const d = document.getElementById('district-filters');
+    const l = document.getElementById('level-filters');
+    if (!d || !l) return;
+    const districts = ['全部', ...PINGTUNG_DISTRICTS];
+    d.innerHTML = districts.map(x => `<span class="filter-chip ${x === activeDistrict ? 'active' : ''}" data-d="${escapeHTML(x)}">${escapeHTML(x)}</span>`).join('');
+    d.querySelectorAll('.filter-chip').forEach(c => c.addEventListener('click', () => {
+        activeDistrict = c.dataset.d;
+        renderFilters();
+        renderUnits();
+    }));
+
+    l.innerHTML = LEVEL_ORDER.map(x => `<span class="filter-chip ${x === activeLevel ? 'active' : ''}" data-l="${escapeHTML(x)}">${escapeHTML(x)}</span>`).join('');
+    l.querySelectorAll('.filter-chip').forEach(c => c.addEventListener('click', () => {
+        activeLevel = c.dataset.l;
+        renderFilters();
+        renderUnits();
+    }));
+}
+
+function renderUnits() {
+    const el = document.getElementById('units-results');
+    const cnt = document.getElementById('unit-count');
+    if (!el) return;
+    let total = 0;
+    const html = PINGTUNG_DISTRICTS.filter(d => activeDistrict === '全部' || activeDistrict === d).map(d => {
+        let arr = (UNITS_DATA[d] || []).filter(u => (activeLevel === '全部' || u.level === activeLevel));
+        if (unitQuery) {
+            const q = unitQuery.toLowerCase();
+            arr = arr.filter(u => (u.name + u.level + u.addr + u.phone).toLowerCase().includes(q));
+        }
+        total += arr.length;
+        if (!arr.length) return '';
+        return `
+            <div>
+                <div class="serif font-semibold text-base mb-2" style="color: var(--green);">${escapeHTML(d)}</div>
+                <div class="grid md:grid-cols-2 gap-2">
+                    ${arr.map(u => `
+                        <div class="unit-card">
+                            <div class="flex items-start justify-between gap-2 mb-1">
+                                <div class="font-semibold text-sm">${escapeHTML(u.name)}</div>
+                                <span class="text-[9px] font-semibold uppercase px-2 py-0.5 rounded" style="background: var(--paper-2); color: var(--ink-soft);">${escapeHTML(u.level)}</span>
+                            </div>
+                            <div class="text-xs text-[var(--ink-soft)] mb-1">📍 ${escapeHTML(u.addr)}</div>
+                            <div class="text-xs text-[var(--ink-muted)] mb-2">📞 聯絡分機：<span class="num-label font-medium">${escapeHTML(u.phone)}</span></div>
+                            ${mapBtnHTML(u.addr)}
+                        </div>
+                    `).join('')}
+                </div>
+            </div>
+        `;
+    }).filter(Boolean).join('<div class="my-3"></div>');
+
+    el.innerHTML = html || `<div class="text-center py-8 text-[var(--ink-muted)]">查無符合此條件的特約單位</div>`;
+    cnt.textContent = `本區共篩選出 ${total} 間特約醫事機構：`;
+}
+
+document.getElementById('unit-search').addEventListener('input', e => {
+    unitQuery = e.target.value.trim();
+    renderUnits();
+});
+
+// 轉介資源檢索篩選器
+let activeRefDistrict = '全部';
+let activeRefCat = '全部';
+let activeRefDomain = '全部';
+let refQuery = '';
+
+const REF_CATS = ['全部', '長照中心', '失智共照', '營養中心', '心衛中心', '輔具中心', '運動中心'];
+const REF_DOMAINS = ['全部', '長照', '認知', '營養', '憂鬱', '輔具', '行動'];
+
+function renderReferralFilters() {
+    const dEl = document.getElementById('ref-district-filters');
+    const cEl = document.getElementById('ref-cat-filters');
+    const domEl = document.getElementById('ref-domain-filters');
+    if (!dEl) return;
+    const districts = ['全部', ...PINGTUNG_DISTRICTS];
+    dEl.innerHTML = districts.map(x => `<span class="filter-chip ${x === activeRefDistrict ? 'active' : ''}" data-v="${escapeHTML(x)}">${escapeHTML(x)}</span>`).join('');
+    dEl.querySelectorAll('.filter-chip').forEach(c => c.addEventListener('click', () => {
+        activeRefDistrict = c.dataset.v;
+        renderReferralFilters();
+        renderReferrals();
+    }));
+
+    cEl.innerHTML = REF_CATS.map(x => `<span class="filter-chip ${x === activeRefCat ? 'active-green' : ''}" data-v="${escapeHTML(x)}">${escapeHTML(x)}</span>`).join('');
+    cEl.querySelectorAll('.filter-chip').forEach(c => c.addEventListener('click', () => {
+        activeRefCat = c.dataset.v;
+        renderReferralFilters();
+        renderReferrals();
+    }));
+
+    domEl.innerHTML = REF_DOMAINS.map(x => `<span class="filter-chip ${x === activeRefDomain ? 'active-purple' : ''}" data-v="${escapeHTML(x)}">${escapeHTML(x)}</span>`).join('');
+    domEl.querySelectorAll('.filter-chip').forEach(c => c.addEventListener('click', () => {
+        activeRefDomain = c.dataset.v;
+        renderReferralFilters();
+        renderReferrals();
+    }));
+}
+
+function renderReferrals() {
+    const el = document.getElementById('ref-results');
+    const cnt = document.getElementById('ref-count');
+    if (!el) return;
+    let arr = REFERRALS_DATA.slice();
+
+    if (activeRefDistrict !== '全部') arr = arr.filter(r => r.district === activeRefDistrict);
+    if (activeRefCat !== '全部') arr = arr.filter(r => r.cat === activeRefCat);
+    if (activeRefDomain !== '全部') arr = arr.filter(r => (r.domains || []).includes(activeRefDomain));
+
+    if (refQuery) {
+        const q = refQuery.toLowerCase();
+        arr = arr.filter(r => (r.name + r.addr + r.phone + r.desc).toLowerCase().includes(q));
+    }
+
+    cnt.textContent = `共篩選出 ${arr.length} 筆對接資源項目：`;
+    if (!arr.length) {
+        el.innerHTML = `<div class="text-center py-8 text-[var(--ink-muted)]">沒有符合當前篩選條件的轉介資源</div>`;
+        return;
+    }
+
+    el.innerHTML = arr.map(r => `
+        <div class="referral-card">
+            <div class="flex items-start justify-between gap-2 mb-1">
+                <div>
+                    <span class="text-[9px] uppercase font-bold px-2 py-0.5 rounded" style="background: var(--burgundy-bg); color: var(--burgundy);">${escapeHTML(r.cat)}</span>
+                    <div class="font-bold text-sm mt-1">${escapeHTML(r.name)}</div>
+                </div>
+                ${mapBtnHTML(r.addr)}
+            </div>
+            <p class="text-xs text-[var(--ink-soft)] leading-relaxed mb-2">${escapeHTML(r.desc)}</p>
+            <div class="text-[11px] text-[var(--ink-muted)] space-y-1 mb-2">
+                <div>📍 地址：${escapeHTML(r.addr)}</div>
+                <div>📞 電話：<span class="num-label">${escapeHTML(r.phone)}</span></div>
+            </div>
+            <div>
+                ${r.domains.map(dn => `<span class="domain-pill" style="background: var(--paper-2); color: var(--gold); border: 1px solid var(--line);">${escapeHTML(dn)}</span>`).join('')}
+            </div>
+        </div>
+    `).join('');
+}
+
+document.getElementById('ref-search').addEventListener('input', e => {
+    refQuery = e.target.value.trim();
+    renderReferrals();
+});
+
+document.getElementById('ref-reset').addEventListener('click', () => {
+    activeRefDistrict = '全部';
+    activeRefCat = '全部';
+    activeRefDomain = '全部';
+    refQuery = '';
+    document.getElementById('ref-search').value = '';
+    renderReferralFilters();
+    renderReferrals();
+});
+
+// KPI 計算自評邏輯
+function renderKPI() {
+    const el = document.getElementById('kpi-rows');
+    if (!el) return;
+    const tierLabels = { official: '屏東縣級法定績效指標 (品管依據)', internal: '機構內部品質管制作為指標 (推薦自評)' };
+    const groups = { official: [], internal: [] };
+    KPI_DEFS.forEach(k => groups[k.tier].push(k));
+
+    el.innerHTML = Object.keys(groups).map(tier => `
+        <div class="mb-6 last:mb-0">
+            <div class="text-xs font-bold uppercase mb-3" style="color: ${tier === 'official' ? 'var(--orange)' : 'var(--green)'};">${tierLabels[tier]}</div>
+            ${groups[tier].map(k => `
+                <div class="grid md:grid-cols-4 gap-3 items-center py-3 border-t border-[var(--line)]">
+                    <div>
+                        <div class="font-bold text-xs">${escapeHTML(k.label)}</div>
+                        <div class="text-[10px] text-[var(--ink-muted)]">屏東目標值：≥ ${k.target}%</div>
+                    </div>
+                    <div>
+                        <div class="text-[10px] text-[var(--ink-muted)] mb-1">個案分子 (${escapeHTML(k.helpNum)})</div>
+                        <input type="number" min="0" class="kpi-input" data-key="${k.key}" data-role="num" placeholder="0">
+                    </div>
+                    <div>
+                        <div class="text-[10px] text-[var(--ink-muted)] mb-1">基底分母 (${escapeHTML(k.helpDen)})</div>
+                        <input type="number" min="0" class="kpi-input" data-key="${k.key}" data-role="den" placeholder="0">
+                    </div>
+                    <div id="kpi-out-${k.key}" class="text-right text-xs font-semibold text-[var(--ink-muted)]">—</div>
+                </div>
+            `).join('')}
+        </div>
+    `).join('');
+
+    el.querySelectorAll('input').forEach(i => i.addEventListener('input', updateKPI));
+}
+
+function updateKPI() {
+    KPI_DEFS.forEach(k => {
+        const numVal = parseFloat(document.querySelector(`input[data-key="${k.key}"][data-role="num"]`).value);
+        const denVal = parseFloat(document.querySelector(`input[data-key="${k.key}"][data-role="den"]`).value);
+        const out = document.getElementById(`kpi-out-${k.key}`);
+        if (!isFinite(numVal) || !isFinite(denVal) || denVal <= 0) {
+            out.innerHTML = '<span class="text-xs text-[var(--ink-muted)]">—</span>';
+            return;
+        }
+        const pct = (numVal / denVal) * 100;
+        const isPass = pct >= k.target;
+        const isWarn = pct >= k.target * 0.8;
+        const cls = isPass ? 'kpi-pass' : (isWarn ? 'kpi-warn' : 'kpi-fail');
+        const label = isPass ? '達標 ✓' : (isWarn ? '接近 △' : '尚需努力 ✕');
+        out.innerHTML = `<span class="kpi-result ${cls}">${pct.toFixed(1)}%　${label}</span>`;
+    });
+}
+
+// 初始化
+function init() {
+    renderDistrictStats();
+    renderDomains();
+    renderErrors();
+    renderHealthEd();
+    renderHealthCenters();
+    renderQA();
+    renderFilters();
+    renderUnits();
+    renderReferralFilters();
+    renderReferrals();
+    renderKPI();
+}
+
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
